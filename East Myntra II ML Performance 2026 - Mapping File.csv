@@ -1,0 +1,918 @@
+DC Code,Source DC,Type,Region,FK Region,AM,RM,GM,ZM,Mensa AL,Mensa CL,SQ,DC Head,City,Clawback Flag,Clawback Phase
+ABT,ABT,ML-DC,South,South,Venkatraj Shanmugam,Gowri Shankar,Prem Kumar,Shirish Ramesh Janai,Abdul Kuthush,Vishista MV,Vijay,Anbarasu V,Chennai,-,-
+ABT-ABR,ABT,Dexter,South,South,Venkatraj Shanmugam,Gowri Shankar,Prem Kumar,Shirish Ramesh Janai,Abdul Kuthush,Vishista MV,Vijay,Anbarasu V,Chennai,-,-
+ABT-ANN,ABT,Dexter,South,South,Venkatraj Shanmugam,Gowri Shankar,Prem Kumar,Shirish Ramesh Janai,Abdul Kuthush,Vishista MV,Vijay,Anbarasu V,Chennai,-,-
+ABT-AVD,ABT,Dexter,South,South,Venkatraj Shanmugam,Gowri Shankar,Prem Kumar,Shirish Ramesh Janai,Abdul Kuthush,Vishista MV,Vijay,Anbarasu V,Chennai,-,-
+ABT-AWT,ABT,Dexter,South,South,Venkatraj Shanmugam,Gowri Shankar,Prem Kumar,Shirish Ramesh Janai,Abdul Kuthush,Vishista MV,Vijay,Anbarasu V,Chennai,-,-
+ABT-GGM,ABT,Dexter,South,South,Venkatraj Shanmugam,Gowri Shankar,Prem Kumar,Shirish Ramesh Janai,Abdul Kuthush,Vishista MV,Vijay,Anbarasu V,Chennai,-,-
+ABT-KRT,ABT,Dexter,South,South,Venkatraj Shanmugam,Gowri Shankar,Prem Kumar,Shirish Ramesh Janai,Abdul Kuthush,Vishista MV,Vijay,Anbarasu V,Chennai,-,-
+ABT-MOP,ABT,Dexter,South,South,Venkatraj Shanmugam,Gowri Shankar,Prem Kumar,Shirish Ramesh Janai,Abdul Kuthush,Vishista MV,Vijay,Anbarasu V,Chennai,-,-
+ABT-MPK,ABT,Dexter,South,South,Venkatraj Shanmugam,Gowri Shankar,Prem Kumar,Shirish Ramesh Janai,Abdul Kuthush,Vishista MV,Vijay,Anbarasu V,Chennai,-,-
+ABT-OTY,ABT,Dexter,South,South,Venkatraj Shanmugam,Gowri Shankar,Prem Kumar,Shirish Ramesh Janai,Abdul Kuthush,Vishista MV,Vijay,Anbarasu V,Chennai,-,-
+ABT-PML,ABT,Dexter,South,South,Venkatraj Shanmugam,Gowri Shankar,Prem Kumar,Shirish Ramesh Janai,Abdul Kuthush,Vishista MV,Vijay,Anbarasu V,Chennai,-,-
+AGR,AGR,ML-DC,North,North,Jayant Kumar Choudhary,Ishwar Prakash Sahani,Manoj Harsh,Jitender Mohanlal,Sudhanshu Ranjan,Mohit Yadav,Anita Bisht,Sandeep Kumar,Agra,-,-
+AGR-AVS,AGR,Dexter,North,North,Jayant Kumar Choudhary,Ishwar Prakash Sahani,Manoj Harsh,Jitender Mohanlal,Sudhanshu Ranjan,Mohit Yadav,Anita Bisht,Sandeep Kumar,Agra,-,-
+AGR-KHR,AGR,Dexter,North,North,Jayant Kumar Choudhary,Ishwar Prakash Sahani,Manoj Harsh,Jitender Mohanlal,Sudhanshu Ranjan,Mohit Yadav,Anita Bisht,Sandeep Kumar,Agra,-,-
+AGR-KML,AGR,Dexter,North,North,Jayant Kumar Choudhary,Ishwar Prakash Sahani,Manoj Harsh,Jitender Mohanlal,Sudhanshu Ranjan,Mohit Yadav,Anita Bisht,Sandeep Kumar,Agra,-,-
+AGR-SMD,AGR,Dexter,North,North,Jayant Kumar Choudhary,Ishwar Prakash Sahani,Manoj Harsh,Jitender Mohanlal,Sudhanshu Ranjan,Mohit Yadav,Anita Bisht,Sandeep Kumar,Agra,-,-
+ALL,ALL,ML-DC,North,North,Sanjeev Kumar Singh,Aditya Kumar Jha,Manoj Harsh,Jitender Mohanlal,Sudhanshu Ranjan,Mohit Yadav,Anita Bisht,Rohit Jayswal,Allahabad,-,-
+ALL-CLN,ALL,Dexter,North,North,Sanjeev Kumar Singh,Aditya Kumar Jha,Manoj Harsh,Jitender Mohanlal,Sudhanshu Ranjan,Mohit Yadav,Anita Bisht,Rohit Jayswal,Allahabad,-,-
+ALL-DMG,ALL,Dexter,North,North,Sanjeev Kumar Singh,Aditya Kumar Jha,Manoj Harsh,Jitender Mohanlal,Sudhanshu Ranjan,Mohit Yadav,Anita Bisht,Rohit Jayswal,Allahabad,-,-
+ALL-KRL,ALL,Dexter,North,North,Sanjeev Kumar Singh,Aditya Kumar Jha,Manoj Harsh,Jitender Mohanlal,Sudhanshu Ranjan,Mohit Yadav,Anita Bisht,Rohit Jayswal,Allahabad,-,-
+ALL-KTR,ALL,Dexter,North,North,Sanjeev Kumar Singh,Aditya Kumar Jha,Manoj Harsh,Jitender Mohanlal,Sudhanshu Ranjan,Mohit Yadav,Anita Bisht,Rohit Jayswal,Allahabad,-,-
+ALL-MNT,ALL,Dexter,North,North,Sanjeev Kumar Singh,Aditya Kumar Jha,Manoj Harsh,Jitender Mohanlal,Sudhanshu Ranjan,Mohit Yadav,Anita Bisht,Rohit Jayswal,Allahabad,-,-
+ALL-NAN,ALL,Dexter,North,North,Sanjeev Kumar Singh,Aditya Kumar Jha,Manoj Harsh,Jitender Mohanlal,Sudhanshu Ranjan,Mohit Yadav,Anita Bisht,Rohit Jayswal,Allahabad,-,-
+AMD,AMD,ML-DC,West,North,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Dilip Yadav,Anant Brahmbhatt,Mayur Joshi,Vaibhav Kottawar,Ahmedabad,-,-
+AMD-AZD,NVP,Dexter,West,North,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Dilip Yadav,Anant Brahmbhatt,Mayur Joshi,Mohammed Sakil Shaikh,Ahmedabad,-,-
+AMD-BOD,NVP,Dexter,West,North,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Dilip Yadav,Anant Brahmbhatt,Mayur Joshi,Mohammed Sakil Shaikh,Ahmedabad,-,-
+AMD-BOP,NVP,Dexter,West,North,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Dilip Yadav,Anant Brahmbhatt,Mayur Joshi,Mohammed Sakil Shaikh,Ahmedabad,-,-
+AMD-CHA,NVP,Dexter,West,North,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Dilip Yadav,Anant Brahmbhatt,Mayur Joshi,Mohammed Sakil Shaikh,Ahmedabad,-,-
+AMD-NAR,NVP,Dexter,West,North,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Dilip Yadav,Anant Brahmbhatt,Mayur Joshi,Mohammed Sakil Shaikh,Ahmedabad,-,-
+AMD-NAV,NVP,Dexter,West,North,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Dilip Yadav,Anant Brahmbhatt,Mayur Joshi,Mohammed Sakil Shaikh,Ahmedabad,-,-
+AMD-SAT,NVP,Dexter,West,North,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Dilip Yadav,Anant Brahmbhatt,Mayur Joshi,Mohammed Sakil Shaikh,Ahmedabad,-,-
+AMD-SCT,NVP,Dexter,West,North,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Dilip Yadav,Anant Brahmbhatt,Mayur Joshi,Mohammed Sakil Shaikh,Ahmedabad,-,-
+AMD-VAS,AMD,Dexter,West,North,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Dilip Yadav,Anant Brahmbhatt,Mayur Joshi,Vaibhav Kottawar,Ahmedabad,-,-
+AND-KLW,VKR,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Vaibhav Dhanawade,Siddharth Rajput,Mayur Joshi,Dhiresh V Tidke,Mumbai,-,-
+AND-KTA,VKR,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Vaibhav Dhanawade,Siddharth Rajput,Mayur Joshi,Dhiresh V Tidke,Mumbai,-,-
+AND-MRL,VKR,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Vaibhav Dhanawade,Siddharth Rajput,Mayur Joshi,Dhiresh V Tidke,Mumbai,-,-
+AND-SAH,VKR,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Vaibhav Dhanawade,Siddharth Rajput,Mayur Joshi,Dhiresh V Tidke,Mumbai,-,-
+AND-SKN,VKR,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Vaibhav Dhanawade,Siddharth Rajput,Mayur Joshi,Dhiresh V Tidke,Mumbai,-,-
+AND-STZ,VKR,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Vaibhav Dhanawade,Siddharth Rajput,Mayur Joshi,Dhiresh V Tidke,Mumbai,-,-
+ATQ,ATQ,ML-DC,North,North,Bikramjeet Singh,Somvir Dalal,Loveleen Singh,Jitender Mohanlal,Surya Kant Shakya,Mohit Yadav,Anita Bisht,Ashima,Amritsar,-,-
+ATQ-CRD,ATQ,Dexter,North,North,Bikramjeet Singh,Somvir Dalal,Loveleen Singh,Jitender Mohanlal,Surya Kant Shakya,Mohit Yadav,Anita Bisht,Ashima,Amritsar,-,-
+ATQ-PTG,ATQ,Dexter,North,North,Bikramjeet Singh,Somvir Dalal,Loveleen Singh,Jitender Mohanlal,Surya Kant Shakya,Mohit Yadav,Anita Bisht,Ashima,Amritsar,-,-
+ATQ-RAA,ATQ,Dexter,North,North,Bikramjeet Singh,Somvir Dalal,Loveleen Singh,Jitender Mohanlal,Surya Kant Shakya,Mohit Yadav,Anita Bisht,Ashima,Amritsar,-,-
+AUN-BNR,WRJ,Dexter,West,Central,Mayur Joshi,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Shraddha Dhatrak,Pune,-,-
+AUN-BVD,WRJ,Dexter,West,Central,Mayur Joshi,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Shraddha Dhatrak,Pune,-,-
+AUN-CTY,WRJ,Dexter,West,Central,Mayur Joshi,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Shraddha Dhatrak,Pune,-,-
+AUN-ERN,WRJ,Dexter,West,Central,Mayur Joshi,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Shraddha Dhatrak,Pune,-,-
+AUN-KDK,WRJ,Dexter,West,Central,Mayur Joshi,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Shraddha Dhatrak,Pune,-,-
+AUN-PAS,WRJ,Dexter,West,Central,Mayur Joshi,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Shraddha Dhatrak,Pune,-,-
+AUN-SNR,WRJ,Dexter,West,Central,Mayur Joshi,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Shraddha Dhatrak,Pune,-,-
+AWP-EGM,GUI,Dexter,South,South,Venkatraj Shanmugam,Gowri Shankar,Prem Kumar,Shirish Ramesh Janai,Abdul Kuthush,Vishista MV,Vijay,Kather Basha H,Chennai,-,-
+AWP-GTN,ABT,Dexter,South,South,Venkatraj Shanmugam,Gowri Shankar,Prem Kumar,Shirish Ramesh Janai,Abdul Kuthush,Vishista MV,Vijay,Anbarasu V,Chennai,-,-
+AWP-KDM,GUI,Dexter,South,South,Venkatraj Shanmugam,Gowri Shankar,Prem Kumar,Shirish Ramesh Janai,Abdul Kuthush,Vishista MV,Vijay,Kather Basha H,Chennai,-,-
+AWP-KLP,ABT,Dexter,South,South,Venkatraj Shanmugam,Gowri Shankar,Prem Kumar,Shirish Ramesh Janai,Abdul Kuthush,Vishista MV,Vijay,Anbarasu V,Chennai,-,-
+AWP-OWP,ABT,Dexter,South,South,Venkatraj Shanmugam,Gowri Shankar,Prem Kumar,Shirish Ramesh Janai,Abdul Kuthush,Vishista MV,Vijay,Anbarasu V,Chennai,-,-
+AWP-PER,ABT,Dexter,South,South,Venkatraj Shanmugam,Gowri Shankar,Prem Kumar,Shirish Ramesh Janai,Abdul Kuthush,Vishista MV,Vijay,Anbarasu V,Chennai,-,-
+BBN,BBN,ML-DC,East,Central,Ranjita Sahu,Sebasis Rayguru,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Srimanta Kumar Sahu,Bhubaneswar,-,-
+BBN-IRC,BBN,Dexter,East,Central,Ranjita Sahu,Sebasis Rayguru,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Srimanta Kumar Sahu,Bhubaneswar,-,-
+BBN-JAT,BBN,Dexter,East,Central,Ranjita Sahu,Sebasis Rayguru,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Srimanta Kumar Sahu,Bhubaneswar,-,-
+BBN-KIT,BBN,Dexter,East,Central,Ranjita Sahu,Sebasis Rayguru,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Srimanta Kumar Sahu,Bhubaneswar,-,-
+BBN-SAL,BBN,Dexter,East,Central,Ranjita Sahu,Sebasis Rayguru,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Srimanta Kumar Sahu,Bhubaneswar,-,-
+BDQ,BDQ,ML-DC,West,North,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Dilip Yadav,Anant Brahmbhatt,Mayur Joshi,Shubham Kumar Tiwari,Baroda,-,-
+BDQ-AJW,BDQ,Dexter,West,North,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Dilip Yadav,Anant Brahmbhatt,Mayur Joshi,Shubham Kumar Tiwari,Baroda,-,-
+BDQ-DIW,BDQ,Dexter,West,North,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Dilip Yadav,Anant Brahmbhatt,Mayur Joshi,Shubham Kumar Tiwari,Baroda,-,-
+BDQ-FAT,BDQ,Dexter,West,North,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Dilip Yadav,Anant Brahmbhatt,Mayur Joshi,Shubham Kumar Tiwari,Baroda,-,-
+BDQ-MJP,BDQ,Dexter,West,North,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Dilip Yadav,Anant Brahmbhatt,Mayur Joshi,Shubham Kumar Tiwari,Baroda,-,-
+BDQ-SUB,BDQ,Dexter,West,North,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Dilip Yadav,Anant Brahmbhatt,Mayur Joshi,Shubham Kumar Tiwari,Baroda,-,-
+BEH-BAT,TLG,Dexter,East,Central,Soumen Biswas,Subir Poddar,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Rahul Sil,Kolkata,-,-
+BEH-JOK,TLG,Dexter,East,Central,Soumen Biswas,Subir Poddar,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Rahul Sil,Kolkata,-,-
+BGR-BKL,JPN,Dexter,South,South,Palaniappan V,Bharath A,Martin A,Shirish Ramesh Janai,Vinay K,Vishista MV,Vijay,Kiran Kumar S / Chandrashekhar R,Bangalore,-,-
+BGR-HUL,JPN,Dexter,South,South,Palaniappan V,Bharath A,Martin A,Shirish Ramesh Janai,Vinay K,Vishista MV,Vijay,Kiran Kumar S / Chandrashekhar R,Bangalore,-,-
+BGR-JDH,JPN,Dexter,South,South,Palaniappan V,Bharath A,Martin A,Shirish Ramesh Janai,Vinay K,Vishista MV,Vijay,Kiran Kumar S / Chandrashekhar R,Bangalore,-,-
+BGR-NSP,JPN,Dexter,South,South,Palaniappan V,Bharath A,Martin A,Shirish Ramesh Janai,Vinay K,Vishista MV,Vijay,Kiran Kumar S / Chandrashekhar R,Bangalore,-,-
+BGR-TKR,JPN,Dexter,South,South,Palaniappan V,Bharath A,Martin A,Shirish Ramesh Janai,Vinay K,Vishista MV,Vijay,Kiran Kumar S / Chandrashekhar R,Bangalore,-,-
+BHO,BHO,ML-DC,West,North,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Jitendra Kumar Sharma,Bhopal,-,-
+BHO-AYP,BHO,Dexter,West,North,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Jitendra Kumar Sharma,Bhopal,-,-
+BHO-BHL,BHO,Dexter,West,North,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Jitendra Kumar Sharma,Bhopal,-,-
+BHO-BJN,BHO,Dexter,West,North,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Jitendra Kumar Sharma,Bhopal,-,-
+BHO-CBH,BHO,Dexter,West,North,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Jitendra Kumar Sharma,Bhopal,-,-
+BHO-HBD,BHO,Dexter,West,North,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Jitendra Kumar Sharma,Bhopal,-,-
+BHO-LAL,BHO,Dexter,West,North,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Jitendra Kumar Sharma,Bhopal,-,-
+BHO-NMK,BHO,Dexter,West,North,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Jitendra Kumar Sharma,Bhopal,-,-
+BLD-BMH,HSR,Dexter,South,South,Palaniappan V,Puneeth TU,Martin A,Shirish Ramesh Janai,Prabhakaran J,Vishista MV,Vijay,Sunil Kumar B,Bangalore,-,-
+BLD-GGL,HSR,Dexter,South,South,Palaniappan V,Puneeth TU,Martin A,Shirish Ramesh Janai,Prabhakaran J,Vishista MV,Vijay,Sunil Kumar B,Bangalore,-,-
+BLD-KAR,HSR,Dexter,South,South,Palaniappan V,Puneeth TU,Martin A,Shirish Ramesh Janai,Prabhakaran J,Vishista MV,Vijay,Sunil Kumar B,Bangalore,-,-
+BLD-KSN,HSR,Dexter,South,South,Palaniappan V,Puneeth TU,Martin A,Shirish Ramesh Janai,Prabhakaran J,Vishista MV,Vijay,Sunil Kumar B,Bangalore,-,-
+BLD-PTV,HSR,Dexter,South,South,Palaniappan V,Puneeth TU,Martin A,Shirish Ramesh Janai,Prabhakaran J,Vishista MV,Vijay,Sunil Kumar B,Bangalore,-,-
+BLD-SJP,HSR,Dexter,South,South,Palaniappan V,Puneeth TU,Martin A,Shirish Ramesh Janai,Prabhakaran J,Vishista MV,Vijay,Sunil Kumar B,Bangalore,-,-
+BND,BND,ML-DC,South,South,Palaniappan V,K K Vishal,Martin A,Shirish Ramesh Janai,Prabhakaran J,Vishista MV,Vijay,Shobanbabu S,Bangalore,-,-
+BND-AVH,BND,Dexter,South,South,Palaniappan V,K K Vishal,Martin A,Shirish Ramesh Janai,Prabhakaran J,Vishista MV,Vijay,Shobanbabu S,Bangalore,-,-
+BND-BGH,BND,Dexter,South,South,Palaniappan V,K K Vishal,Martin A,Shirish Ramesh Janai,Prabhakaran J,Vishista MV,Vijay,Shobanbabu S,Bangalore,-,-
+BND-HBR,BND,Dexter,South,South,Palaniappan V,K K Vishal,Martin A,Shirish Ramesh Janai,Prabhakaran J,Vishista MV,Vijay,Shobanbabu S,Bangalore,-,-
+BND-HMU,BND,Dexter,South,South,Palaniappan V,K K Vishal,Martin A,Shirish Ramesh Janai,Prabhakaran J,Vishista MV,Vijay,Shobanbabu S,Bangalore,-,-
+BND-HSK,BND,Dexter,South,South,Palaniappan V,K K Vishal,Martin A,Shirish Ramesh Janai,Prabhakaran J,Vishista MV,Vijay,Shobanbabu S,Bangalore,-,-
+BND-KRP,BND,Dexter,South,South,Palaniappan V,K K Vishal,Martin A,Shirish Ramesh Janai,Prabhakaran J,Vishista MV,Vijay,Shobanbabu S,Bangalore,-,-
+BND-KTN,BND,Dexter,South,South,Palaniappan V,K K Vishal,Martin A,Shirish Ramesh Janai,Prabhakaran J,Vishista MV,Vijay,Shobanbabu S,Bangalore,-,-
+BND-OML,BND,Dexter,South,South,Palaniappan V,K K Vishal,Martin A,Shirish Ramesh Janai,Prabhakaran J,Vishista MV,Vijay,Shobanbabu S,Bangalore,-,-
+BND-SHL,BND,Dexter,South,South,Palaniappan V,K K Vishal,Martin A,Shirish Ramesh Janai,Prabhakaran J,Vishista MV,Vijay,Shobanbabu S,Bangalore,-,-
+BRL,BRL,ML-DC,North,North,Ashutosh Singh,Rajan Singh Poswal,Manoj Harsh,Jitender Mohanlal,Anil Sharma,Mohit Yadav,Anita Bisht,Deep Chandra Pandey,Bareilly,-,-
+BRL-BLE,BRL,Dexter,North,North,Ashutosh Singh,Rajan Singh Poswal,Manoj Harsh,Jitender Mohanlal,Anil Sharma,Mohit Yadav,Anita Bisht,Deep Chandra Pandey,Bareilly,-,-
+BRT,BRT,ML-DC,East,Central,Soumen Biswas,Subir Poddar,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Chandreyee Kundu,Kolkata,-,-
+BRT-BGA,BRT,Dexter,East,Central,Soumen Biswas,Subir Poddar,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Chandreyee Kundu,Kolkata,-,-
+BRT-BKP,BRT,Dexter,East,Central,Soumen Biswas,Subir Poddar,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Chandreyee Kundu,Kolkata,-,-
+BRT-BTR,BRT,Dexter,East,Central,Soumen Biswas,Subir Poddar,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Chandreyee Kundu,Kolkata,-,-
+BRT-KAL,BRT-KAL,Dexter,East,Central,Soumen Biswas,Subir Poddar,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Chandreyee Kundu,Kolkata,Clawback,Clawback 1
+BRT-KAL,BRT-KAL,Dexter,East,Central,Soumen Biswas,Subir Poddar,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Chandreyee Kundu,Kolkata,Clawback,Clawback 1
+BRT-MDN,BRT-MDN,Dexter,East,Central,Soumen Biswas,Subir Poddar,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Chandreyee Kundu,Kolkata,-,-
+BRT-NAI,BRT-NAI,Dexter,East,Central,Soumen Biswas,Subir Poddar,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Chandreyee Kundu,Kolkata,Clawback,-
+BRT-NAI,BRT-NAI,Dexter,East,Central,Soumen Biswas,Subir Poddar,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Chandreyee Kundu,Kolkata,Clawback,-
+BRT-NMT,BRT,Dexter,East,Central,Soumen Biswas,Subir Poddar,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Chandreyee Kundu,Kolkata,-,-
+BRT-PLT,BRT,Dexter,East,Central,Soumen Biswas,Subir Poddar,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Chandreyee Kundu,Kolkata,-,-
+BRT-SER,BRT-SER,Dexter,East,Central,Soumen Biswas,Subir Poddar,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Chandreyee Kundu,Kolkata,Clawback,Clawback 1
+BSK-BSV,YES,Dexter,South,South,Palaniappan V,Bharath A,Martin A,Shirish Ramesh Janai,Akash M,Vishista MV,Vijay,Manjunath KG / Naveen N,Bangalore,-,-
+BSK-JVD,YES,Dexter,South,South,Palaniappan V,Bharath A,Martin A,Shirish Ramesh Janai,Akash M,Vishista MV,Vijay,Manjunath KG / Naveen N,Bangalore,-,-
+BSK-KIM,YES,Dexter,South,South,Palaniappan V,Bharath A,Martin A,Shirish Ramesh Janai,Akash M,Vishista MV,Vijay,Manjunath KG / Naveen N,Bangalore,-,-
+BSK-MOD,YES,Dexter,South,South,Palaniappan V,Bharath A,Martin A,Shirish Ramesh Janai,Akash M,Vishista MV,Vijay,Manjunath KG / Naveen N,Bangalore,-,-
+BSK-RPC,YES,Dexter,South,South,Palaniappan V,Bharath A,Martin A,Shirish Ramesh Janai,Akash M,Vishista MV,Vijay,Manjunath KG / Naveen N,Bangalore,-,-
+BSK-RRN,YES,Dexter,South,South,Palaniappan V,Bharath A,Martin A,Shirish Ramesh Janai,Akash M,Vishista MV,Vijay,Manjunath KG / Naveen N,Bangalore,-,-
+BSK-SRN,YES,Dexter,South,South,Palaniappan V,Bharath A,Martin A,Shirish Ramesh Janai,Akash M,Vishista MV,Vijay,Manjunath KG / Naveen N,Bangalore,-,-
+BWR-KAN,BBN,Dexter,East,Central,Ranjita Sahu,Sebasis Rayguru,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Srimanta Kumar Sahu,Bhubaneswar,-,-
+BWR-NYP,BBN,Dexter,East,Central,Ranjita Sahu,Sebasis Rayguru,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Srimanta Kumar Sahu,Bhubaneswar,-,-
+BWR-OLT,BBN,Dexter,East,Central,Ranjita Sahu,Sebasis Rayguru,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Srimanta Kumar Sahu,Bhubaneswar,-,-
+BWR-RAS,BBN,Dexter,East,Central,Ranjita Sahu,Sebasis Rayguru,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Srimanta Kumar Sahu,Bhubaneswar,-,-
+CAR,CAR,ML-DC,North,North,Rohit Kumar,Shalini Singh,Loveleen Singh,Jitender Mohanlal,Surya Kant Shakya,Mohit Yadav,Anita Bisht,Pratibha Khurana,Chandigarh,-,-
+CAR-AMB,CAR,Dexter,North,North,Rohit Kumar,Shalini Singh,Loveleen Singh,Jitender Mohanlal,Surya Kant Shakya,Mohit Yadav,Anita Bisht,Pratibha Khurana,Chandigarh,-,-
+CAR-BRL,CAR,Dexter,North,North,Rohit Kumar,Shalini Singh,Loveleen Singh,Jitender Mohanlal,Surya Kant Shakya,Mohit Yadav,Anita Bisht,Pratibha Khurana,Chandigarh,-,-
+CAR-BUS,CAR,Dexter,North,North,Rohit Kumar,Shalini Singh,Loveleen Singh,Jitender Mohanlal,Surya Kant Shakya,Mohit Yadav,Anita Bisht,Pratibha Khurana,Chandigarh,-,-
+CAR-DSC,CAR,Dexter,North,North,Rohit Kumar,Shalini Singh,Loveleen Singh,Jitender Mohanlal,Surya Kant Shakya,Mohit Yadav,Anita Bisht,Pratibha Khurana,Chandigarh,-,-
+CAR-KHR,CAR-KHR,Dexter,North,North,Rohit Kumar,Shalini Singh,Loveleen Singh,Jitender Mohanlal,Surya Kant Shakya,Mohit Yadav,Anita Bisht,Pratibha Khurana,Mohali,Clawback,Clawback 1
+CAR-KMB,CAR,Dexter,North,North,Rohit Kumar,Shalini Singh,Loveleen Singh,Jitender Mohanlal,Surya Kant Shakya,Mohit Yadav,Anita Bisht,Pratibha Khurana,Mohali,-,-
+CAR-MDN,CAR,Dexter,North,North,Rohit Kumar,Shalini Singh,Loveleen Singh,Jitender Mohanlal,Surya Kant Shakya,Mohit Yadav,Anita Bisht,Pratibha Khurana,Mohali,-,-
+CAR-MMJ,CAR,Dexter,North,North,Rohit Kumar,Shalini Singh,Loveleen Singh,Jitender Mohanlal,Surya Kant Shakya,Mohit Yadav,Anita Bisht,Pratibha Khurana,Chandigarh,-,-
+CAR-MTR,CAR,Dexter,North,North,Rohit Kumar,Shalini Singh,Loveleen Singh,Jitender Mohanlal,Surya Kant Shakya,Mohit Yadav,Anita Bisht,Pratibha Khurana,Mohali,-,-
+CAR-PAS,CAR,Dexter,North,North,Rohit Kumar,Shalini Singh,Loveleen Singh,Jitender Mohanlal,Surya Kant Shakya,Mohit Yadav,Anita Bisht,Pratibha Khurana,Chandigarh,-,-
+CAR-PKL,CAR,Dexter,North,North,Rohit Kumar,Shalini Singh,Loveleen Singh,Jitender Mohanlal,Surya Kant Shakya,Mohit Yadav,Anita Bisht,Pratibha Khurana,Chandigarh,-,-
+CAR-ZIR,CAR,Dexter,North,North,Rohit Kumar,Shalini Singh,Loveleen Singh,Jitender Mohanlal,Surya Kant Shakya,Mohit Yadav,Anita Bisht,Pratibha Khurana,Chandigarh,-,-
+CAR-ZIR,CAR,Dexter,North,North,Rohit Kumar,Shalini Singh,Loveleen Singh,Jitender Mohanlal,Surya Kant Shakya,Mohit Yadav,Anita Bisht,Pratibha Khurana,Chandigarh,-,-
+CBR-GTK,VKR,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Vaibhav Dhanawade,Siddharth Rajput,Mayur Joshi,Dhiresh V Tidke,Mumbai,-,-
+CBR-KLE,VKR,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Vaibhav Dhanawade,Siddharth Rajput,Mayur Joshi,Dhiresh V Tidke,Mumbai,-,-
+CBR-PNG,VKR,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Vaibhav Dhanawade,Siddharth Rajput,Mayur Joshi,Dhiresh V Tidke,Mumbai,-,-
+CBR-UNP,VKR,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Vaibhav Dhanawade,Siddharth Rajput,Mayur Joshi,Dhiresh V Tidke,Mumbai,-,-
+CBR-WDA,VKR,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Vaibhav Dhanawade,Siddharth Rajput,Mayur Joshi,Dhiresh V Tidke,Mumbai,-,-
+CCU,CCU,ML-DC,East,Central,Soumen Biswas,Subir Poddar,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Partha Ghosh,Kolkata,-,-
+CCU-BBH,CCU,Dexter,East,Central,Soumen Biswas,Subir Poddar,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Partha Ghosh,Kolkata,-,-
+CCU-BLG,CCU,Dexter,East,Central,Soumen Biswas,Subir Poddar,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Partha Ghosh,Kolkata,-,-
+CCU-BLG,CCU,Dexter,East,Central,Soumen Biswas,Subir Poddar,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Partha Ghosh,Kolkata,-,-
+CCU-BST,BRT,Dexter,East,Central,Soumen Biswas,Subir Poddar,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Chandreyee Kundu,Kolkata,-,-
+CCU-DMD,CCU,Dexter,East,Central,Soumen Biswas,Subir Poddar,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Partha Ghosh,Kolkata,-,-
+CCU-LKT,CCU,Dexter,East,Central,Soumen Biswas,Subir Poddar,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Partha Ghosh,Kolkata,-,-
+CCU-NGB,CCU,Dexter,East,Central,Soumen Biswas,Subir Poddar,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Partha Ghosh,Kolkata,-,-
+CCU-NWT,CCU,Dexter,East,Central,Soumen Biswas,Subir Poddar,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Partha Ghosh,Kolkata,-,-
+CCU-SCV,CCU,Dexter,East,Central,Soumen Biswas,Subir Poddar,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Partha Ghosh,Kolkata,-,-
+CCU-SKP,CCU,Dexter,East,Central,Soumen Biswas,Subir Poddar,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Partha Ghosh,Kolkata,-,-
+CCU-SLT,CCU,Dexter,East,Central,Soumen Biswas,Subir Poddar,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Partha Ghosh,Kolkata,-,-
+CDL-BLT,MPR,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Vikrant Pratap,Aditya khurana,Anita Bisht,Susmita Chavan,Delhi,-,-
+CDL-DRY,LXR,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Ravindra Kumar,Aditya khurana,Anita Bisht,Akriti Ranjan / Manish Sharma,Delhi,-,-
+CJB,CJB,ML-DC,South,South,Sanjib Banerjee,Ganesh BR,Prem Kumar,Shirish Ramesh Janai,Abdul Kuthush,Vishista MV,Vijay,Franklin Joseph R,Coimbatore,-,-
+CJB-GPY,CJB,Dexter,South,South,Sanjib Banerjee,Ganesh BR,Prem Kumar,Shirish Ramesh Janai,Abdul Kuthush,Vishista MV,Vijay,Franklin Joseph R,Coimbatore,-,-
+CJB-KMR,CJB,Dexter,South,South,Sanjib Banerjee,Ganesh BR,Prem Kumar,Shirish Ramesh Janai,Abdul Kuthush,Vishista MV,Vijay,Franklin Joseph R,Coimbatore,-,-
+CJB-PLM,CJB,Dexter,South,South,Sanjib Banerjee,Ganesh BR,Prem Kumar,Shirish Ramesh Janai,Abdul Kuthush,Vishista MV,Vijay,Franklin Joseph R,Coimbatore,-,-
+CJB-RSP,CJB,Dexter,South,South,Sanjib Banerjee,Ganesh BR,Prem Kumar,Shirish Ramesh Janai,Abdul Kuthush,Vishista MV,Vijay,Franklin Joseph R,Coimbatore,-,-
+CTK,CTK,Dexter,East,East,Ranjita Sahu,Sebasis Rayguru,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Srimanta Kumar Sahu,Cuttack,Clawback,Clawback 1
+CTP-ABP,YSG,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Meghna,Abdul Lathif,Vijay,Matta Prema Kumar / B Praveen kumar,Hyderabad,-,-
+CTP-CPT,YSG,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Meghna,Abdul Lathif,Vijay,Matta Prema Kumar / B Praveen kumar,Hyderabad,-,-
+CTP-VCK,YSG,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Meghna,Abdul Lathif,Vijay,Matta Prema Kumar / B Praveen kumar,Hyderabad,-,-
+CTP-VPM,YSG,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Meghna,Abdul Lathif,Vijay,Matta Prema Kumar / B Praveen kumar,Hyderabad,-,-
+CTY-CHO,HEB,Dexter,South,South,Palaniappan V,K K Vishal,Martin A,Shirish Ramesh Janai,Vinay K,Vishista MV,Vijay,Shivaraj K,Bangalore,-,-
+CTY-PKN,BND,Dexter,South,South,Palaniappan V,K K Vishal,Martin A,Shirish Ramesh Janai,Prabhakaran J,Vishista MV,Vijay,Shobanbabu S,Bangalore,-,-
+CTY-VSN,BND,Dexter,South,South,Palaniappan V,K K Vishal,Martin A,Shirish Ramesh Janai,Prabhakaran J,Vishista MV,Vijay,Shobanbabu S,Bangalore,-,-
+DKU-BDL,DKU-BDL,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Bhanudas Gharat,Siddharth Rajput,Mayur Joshi,Nilesh Sakpal,Mumbai,Clawback,Clawback 1
+DKU-DMW,DMB,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Bhanudas Gharat,Siddharth Rajput,Mayur Joshi,Nilesh Sakpal,Mumbai,-,-
+DKU-KNE,DMB,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Bhanudas Gharat,Siddharth Rajput,Mayur Joshi,Nilesh Sakpal,Mumbai,-,-
+DKU-KNW,DMB,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Bhanudas Gharat,Siddharth Rajput,Mayur Joshi,Nilesh Sakpal,Mumbai,-,-
+DKU-PDM,DMB,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Bhanudas Gharat,Siddharth Rajput,Mayur Joshi,Nilesh Sakpal,Mumbai,-,-
+DKU-ULS,DMB,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Bhanudas Gharat,Siddharth Rajput,Mayur Joshi,Nilesh Sakpal,Mumbai,-,-
+DLG-DLC,LXR,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Ravindra Kumar,Aditya khurana,Anita Bisht,Akriti Ranjan / Manish Sharma,Delhi,-,-
+DLG-GCN,LXR,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Ravindra Kumar,Aditya khurana,Anita Bisht,Akriti Ranjan / Manish Sharma,Delhi,-,-
+DLG-GGV,LXR,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Ravindra Kumar,Aditya khurana,Anita Bisht,Akriti Ranjan / Manish Sharma,Delhi,-,-
+DLG-KNR,LXR,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Ravindra Kumar,Aditya khurana,Anita Bisht,Akriti Ranjan / Manish Sharma,Delhi,-,-
+DLG-KVP,LXR,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Ravindra Kumar,Aditya khurana,Anita Bisht,Akriti Ranjan / Manish Sharma,Delhi,-,-
+DLG-SNV,LXR,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Ravindra Kumar,Aditya khurana,Anita Bisht,Akriti Ranjan / Manish Sharma,Delhi,-,-
+DLG-WLC,LXR,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Ravindra Kumar,Aditya khurana,Anita Bisht,Akriti Ranjan / Manish Sharma,Delhi,-,-
+DMB,DMB,ML-DC,West,West,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Bhanudas Gharat,Siddharth Rajput,Mayur Joshi,Nilesh Sakpal,Mumbai,-,-
+DRD,DRD,ML-DC,North,North,Ashish Nautiyal,Amit Naithani,Loveleen Singh,Jitender Mohanlal,Anil Sharma,Mohit Yadav,Anita Bisht,Deepika Bahuguna,Dehradun,-,-
+DRD-AJB,DRD,Dexter,North,North,Ashish Nautiyal,Amit Naithani,Loveleen Singh,Jitender Mohanlal,Anil Sharma,Mohit Yadav,Anita Bisht,Deepika Bahuguna,Dehradun,-,-
+DRD-CVR,DRD,Dexter,North,North,Ashish Nautiyal,Amit Naithani,Loveleen Singh,Jitender Mohanlal,Anil Sharma,Mohit Yadav,Anita Bisht,Deepika Bahuguna,Dehradun,-,-
+DRD-DOI,DRD,Dexter,North,North,Ashish Nautiyal,Amit Naithani,Loveleen Singh,Jitender Mohanlal,Anil Sharma,Mohit Yadav,Anita Bisht,Deepika Bahuguna,Dehradun,-,-
+DRD-IPS,DRD,Dexter,North,North,Ashish Nautiyal,Amit Naithani,Loveleen Singh,Jitender Mohanlal,Anil Sharma,Mohit Yadav,Anita Bisht,Deepika Bahuguna,Dehradun,-,-
+DRD-JLG,DRD,Dexter,North,North,Ashish Nautiyal,Amit Naithani,Loveleen Singh,Jitender Mohanlal,Anil Sharma,Mohit Yadav,Anita Bisht,Deepika Bahuguna,Dehradun,-,-
+DRD-PEN,DRD,Dexter,North,North,Ashish Nautiyal,Amit Naithani,Loveleen Singh,Jitender Mohanlal,Anil Sharma,Mohit Yadav,Anita Bisht,Deepika Bahuguna,Dehradun,-,-
+DRD-RPR,DRD,Dexter,North,North,Ashish Nautiyal,Amit Naithani,Loveleen Singh,Jitender Mohanlal,Anil Sharma,Mohit Yadav,Anita Bisht,Deepika Bahuguna,Dehradun,-,-
+DRD-RRR,DRD,Dexter,North,North,Ashish Nautiyal,Amit Naithani,Loveleen Singh,Jitender Mohanlal,Anil Sharma,Mohit Yadav,Anita Bisht,Deepika Bahuguna,Dehradun,-,-
+DRD-SDR,DRD,Dexter,North,North,Ashish Nautiyal,Amit Naithani,Loveleen Singh,Jitender Mohanlal,Anil Sharma,Mohit Yadav,Anita Bisht,Deepika Bahuguna,Dehradun,-,-
+DRD-SQI,DRD,Dexter,North,North,Ashish Nautiyal,Amit Naithani,Loveleen Singh,Jitender Mohanlal,Anil Sharma,Mohit Yadav,Anita Bisht,Deepika Bahuguna,Dehradun,-,-
+EDP,EDP,ML-DC,South,South,Nithin Madhanan K M,Robi C Rajan,Vineeth V,Shirish Ramesh Janai,Abdul Kuthush,Vishista MV,Vijay,Nigil George,Cochin,-,-
+EDP-CPN,EDP,Dexter,South,South,Nithin Madhanan K M,Robi C Rajan,Vineeth V,Shirish Ramesh Janai,Abdul Kuthush,Vishista MV,Vijay,Nigil George,Cochin,-,-
+EDP-KKN,EDP,Dexter,South,South,Nithin Madhanan K M,Robi C Rajan,Vineeth V,Shirish Ramesh Janai,Abdul Kuthush,Vishista MV,Vijay,Nigil George,Cochin,-,-
+EDP-MGD,EDP,Dexter,South,South,Nithin Madhanan K M,Robi C Rajan,Vineeth V,Shirish Ramesh Janai,Abdul Kuthush,Vishista MV,Vijay,Nigil George,Cochin,-,-
+EDP-PLM,EDP,Dexter,South,South,Nithin Madhanan K M,Robi C Rajan,Vineeth V,Shirish Ramesh Janai,Abdul Kuthush,Vishista MV,Vijay,Nigil George,Cochin,-,-
+ELC,ELC,ML-DC,South,South,Palaniappan V,K K Vishal,Martin A,Shirish Ramesh Janai,Vinay K,Vishista MV,Vijay,Srinivas Murthy BN,Bangalore,-,-
+ELC-ATB,ELC,Dexter,South,South,Palaniappan V,K K Vishal,Martin A,Shirish Ramesh Janai,Vinay K,Vishista MV,Vijay,Srinivas Murthy BN,Bangalore,-,-
+ELC-BAI,ELC,Dexter,South,South,Palaniappan V,K K Vishal,Martin A,Shirish Ramesh Janai,Vinay K,Vishista MV,Vijay,Srinivas Murthy BN,Bangalore,-,-
+ELC-DOM,ELC,Dexter,South,South,Palaniappan V,K K Vishal,Martin A,Shirish Ramesh Janai,Vinay K,Vishista MV,Vijay,Srinivas Murthy BN,Bangalore,Clawback,-
+ELC-GTR,JPN,Dexter,South,South,Palaniappan V,Bharath A,Martin A,Shirish Ramesh Janai,Vinay K,Vishista MV,Vijay,Kiran Kumar S / Chandrashekhar R,Bangalore,-,-
+ELC-GUL,ELC,Dexter,South,South,Palaniappan V,K K Vishal,Martin A,Shirish Ramesh Janai,Vinay K,Vishista MV,Vijay,Srinivas Murthy BN,Bangalore,-,-
+ELC-JIG,ELC,Dexter,South,South,Palaniappan V,K K Vishal,Martin A,Shirish Ramesh Janai,Vinay K,Vishista MV,Vijay,Srinivas Murthy BN,Bangalore,Clawback,-
+ELC-NLD,ELC,Dexter,South,South,Palaniappan V,K K Vishal,Martin A,Shirish Ramesh Janai,Vinay K,Vishista MV,Vijay,Srinivas Murthy BN,Bangalore,-,-
+ELC-NRL,ELC,Dexter,South,South,Palaniappan V,K K Vishal,Martin A,Shirish Ramesh Janai,Vinay K,Vishista MV,Vijay,Srinivas Murthy BN,Bangalore,-,-
+ELC-NTN,ELC,Dexter,South,South,Palaniappan V,K K Vishal,Martin A,Shirish Ramesh Janai,Vinay K,Vishista MV,Vijay,Srinivas Murthy BN,Bangalore,-,-
+FAR,FAR,ML-DC,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Akshay Ramesh K,Aditya khurana,Anita Bisht,Kirti Kumar,Faridabad,-,-
+FAR-AJN,FAR,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Akshay Ramesh K,Aditya khurana,Anita Bisht,Kirti Kumar,Faridabad,-,-
+FAR-ASK,FAR,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Akshay Ramesh K,Aditya khurana,Anita Bisht,Kirti Kumar,Faridabad,-,-
+FAR-BLG,FAR,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Akshay Ramesh K,Aditya khurana,Anita Bisht,Kirti Kumar,Faridabad,-,-
+FAR-GRN,FAR,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Akshay Ramesh K,Aditya khurana,Anita Bisht,Kirti Kumar,Faridabad,-,-
+FAR-JWC,FAR,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Akshay Ramesh K,Aditya khurana,Anita Bisht,Kirti Kumar,Faridabad,-,-
+FAR-NHR,FAR,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Akshay Ramesh K,Aditya khurana,Anita Bisht,Kirti Kumar,Faridabad,-,-
+FAR-NIT,FAR,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Akshay Ramesh K,Aditya khurana,Anita Bisht,Kirti Kumar,Faridabad,-,-
+FAR-OLD,FAR,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Akshay Ramesh K,Aditya khurana,Anita Bisht,Kirti Kumar,Faridabad,-,-
+FDG,FDG,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Sadu Sai Aneesh Babu,Abdul Lathif,Vijay,Kurmi Sonia kumari,Hyderabad,-,-
+FRT,FRT,ML-DC,West,Central,Rohit Pujary,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Bhanudas Gharat,Siddharth Rajput,Mayur Joshi,Shoaib Punjabi,Mumbai,-,-
+FRT-AGP,FRT,Dexter,West,Central,Rohit Pujary,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Bhanudas Gharat,Siddharth Rajput,Mayur Joshi,Shoaib Punjabi,Mumbai,-,-
+FRT-CLB,FRT,Dexter,West,Central,Rohit Pujary,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Bhanudas Gharat,Siddharth Rajput,Mayur Joshi,Shoaib Punjabi,Mumbai,-,-
+FRT-CST,FRT,Dexter,West,Central,Rohit Pujary,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Bhanudas Gharat,Siddharth Rajput,Mayur Joshi,Shoaib Punjabi,Mumbai,-,-
+FRT-MAZ,FRT,Dexter,West,Central,Rohit Pujary,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Bhanudas Gharat,Siddharth Rajput,Mayur Joshi,Shoaib Punjabi,Mumbai,-,-
+GAU,GAU,ML-DC,East,Central,Amit Kumar Singh,Aman Kumar,Parag Kashyap,Wamiq Wadood,Farhan Khan,Saket Kumar,Mousumi,Pankaj Talukdar,Guwahati,-,-
+GAU-BST,GAU,Dexter,East,Central,Amit Kumar Singh,Aman Kumar,Parag Kashyap,Wamiq Wadood,Farhan Khan,Saket Kumar,Mousumi,Pankaj Talukdar,Guwahati,-,-
+GAU-DIS,GAU,Dexter,East,Central,Amit Kumar Singh,Aman Kumar,Parag Kashyap,Wamiq Wadood,Farhan Khan,Saket Kumar,Mousumi,Pankaj Talukdar,Guwahati,-,-
+GAU-GAN,GAU,Dexter,East,Central,Amit Kumar Singh,Aman Kumar,Parag Kashyap,Wamiq Wadood,Farhan Khan,Saket Kumar,Mousumi,Pankaj Talukdar,Guwahati,-,-
+GAU-NAR,GAU,Dexter,East,Central,Amit Kumar Singh,Aman Kumar,Parag Kashyap,Wamiq Wadood,Farhan Khan,Saket Kumar,Mousumi,Pankaj Talukdar,Guwahati,-,-
+GAU-SIX,GAU,Dexter,East,Central,Amit Kumar Singh,Aman Kumar,Parag Kashyap,Wamiq Wadood,Farhan Khan,Saket Kumar,Mousumi,Pankaj Talukdar,Guwahati,-,-
+GDB-AIR,NRL,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Bhanudas Gharat,Siddharth Rajput,Mayur Joshi,Kalpesh Gurav,Mumbai,-,-
+GDB-BAL,NRL,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Bhanudas Gharat,Siddharth Rajput,Mayur Joshi,Kalpesh Gurav,Mumbai,-,-
+GDB-GAN,NRL,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Bhanudas Gharat,Siddharth Rajput,Mayur Joshi,Kalpesh Gurav,Mumbai,-,-
+GDB-KAL,NRL,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Bhanudas Gharat,Siddharth Rajput,Mayur Joshi,Kalpesh Gurav,Mumbai,-,-
+GDB-KPT,NRL,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Bhanudas Gharat,Siddharth Rajput,Mayur Joshi,Kalpesh Gurav,Mumbai,-,-
+GDB-WGB,NRL,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Bhanudas Gharat,Siddharth Rajput,Mayur Joshi,Kalpesh Gurav,Mumbai,-,-
+GDB-WGH,NRL,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Bhanudas Gharat,Siddharth Rajput,Mayur Joshi,Kalpesh Gurav,Mumbai,-,-
+GKP,GKP,ML-DC,North,North,Ambrish Shukla,Rakesh Kumar Shahi,Manoj Harsh,Jitender Mohanlal,Anil Sharma,Mohit Yadav,Anita Bisht,Ranjeet Sharma,Gorakhpur,-,-
+GKP-BTH,GKP,Dexter,North,North,Ambrish Shukla,Rakesh Kumar Shahi,Manoj Harsh,Jitender Mohanlal,Anil Sharma,Mohit Yadav,Anita Bisht,Ranjeet Sharma,Gorakhpur,-,-
+GKP-GOR,GKP,Dexter,North,North,Ambrish Shukla,Rakesh Kumar Shahi,Manoj Harsh,Jitender Mohanlal,Anil Sharma,Mohit Yadav,Anita Bisht,Ranjeet Sharma,Gorakhpur,-,-
+GKP-SKD,GKP,Dexter,North,North,Ambrish Shukla,Rakesh Kumar Shahi,Manoj Harsh,Jitender Mohanlal,Anil Sharma,Mohit Yadav,Anita Bisht,Ranjeet Sharma,Gorakhpur,-,-
+GND,GND,ML-DC,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Omender Singh,Greater Noida,-,-
+GOI,GOI,ML-DC,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Dwarkanath Vasant Manjarekar,Goa,-,-
+GOI-COM,GOI,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Dwarkanath Vasant Manjarekar,Goa,-,-
+GOI-POR,GOI,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Dwarkanath Vasant Manjarekar,Goa,-,-
+GOI-VEL,GOI,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Dwarkanath Vasant Manjarekar,Goa,-,-
+GRG,GRG,ML-DC,West,Central,Rohit Pujary,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Nawed Quazi,Siddharth Rajput,Mayur Joshi,Sanjay Waghmare,Mumbai,-,-
+GRG-BRW,GRG,Dexter,West,Central,Rohit Pujary,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Nawed Quazi,Siddharth Rajput,Mayur Joshi,Sanjay Waghmare,Mumbai,-,-
+GRG-CKP,GRG,Dexter,West,Central,Rohit Pujary,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Nawed Quazi,Siddharth Rajput,Mayur Joshi,Sanjay Waghmare,Mumbai,-,-
+GRG-LIC,GRG,Dexter,West,Central,Rohit Pujary,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Nawed Quazi,Siddharth Rajput,Mayur Joshi,Sanjay Waghmare,Mumbai,-,-
+GRG-MLN,GRG,Dexter,West,Central,Rohit Pujary,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Nawed Quazi,Siddharth Rajput,Mayur Joshi,Sanjay Waghmare,Mumbai,-,-
+GRG-MLV,GRG,Dexter,West,Central,Rohit Pujary,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Nawed Quazi,Siddharth Rajput,Mayur Joshi,Sanjay Waghmare,Mumbai,-,-
+GRG-MLW,GRG,Dexter,West,Central,Rohit Pujary,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Nawed Quazi,Siddharth Rajput,Mayur Joshi,Sanjay Waghmare,Mumbai,-,-
+GRG-MVR,GRG,Dexter,West,Central,Rohit Pujary,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Nawed Quazi,Siddharth Rajput,Mayur Joshi,Sanjay Waghmare,Mumbai,-,-
+GRM,GRM,ML-DC,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Prashant Tiwari,Mohit Yadav,Anita Bisht,Mukesh Chaudhary,Gurgaon,-,-
+GRM-APM,GRM,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Prashant Tiwari,Mohit Yadav,Anita Bisht,Mukesh Chaudhary,Gurgaon,-,-
+GRM-APS,GRM,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Prashant Tiwari,Mohit Yadav,Anita Bisht,Mukesh Chaudhary,Gurgaon,-,-
+GRM-ARD,GRM,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Prashant Tiwari,Mohit Yadav,Anita Bisht,Mukesh Chaudhary,Gurgaon,-,-
+GRM-BDS,GUR,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Prashant Tiwari,Mohit Yadav,Anita Bisht,Shreekant Sharma,Gurgaon,-,-
+GRM-BKW,GRM,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Prashant Tiwari,Mohit Yadav,Anita Bisht,Mukesh Chaudhary,Gurgaon,-,-
+GRM-BNP,GUR,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Prashant Tiwari,Mohit Yadav,Anita Bisht,Shreekant Sharma,Gurgaon,-,-
+GRM-BSI,GUR,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Prashant Tiwari,Mohit Yadav,Anita Bisht,Shreekant Sharma,Gurgaon,-,-
+GRM-CLB,GUR,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Prashant Tiwari,Mohit Yadav,Anita Bisht,Shreekant Sharma,Gurgaon,-,-
+GRM-CLH,GUR,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Prashant Tiwari,Mohit Yadav,Anita Bisht,Shreekant Sharma,Gurgaon,-,-
+GRM-DLF,GRM,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Prashant Tiwari,Mohit Yadav,Anita Bisht,Mukesh Chaudhary,Gurgaon,-,-
+GRM-GCE,GRM,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Prashant Tiwari,Mohit Yadav,Anita Bisht,Mukesh Chaudhary,Gurgaon,-,-
+GRM-HIC,GRM,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Prashant Tiwari,Mohit Yadav,Anita Bisht,Mukesh Chaudhary,Gurgaon,-,-
+GRM-HKB,GRM,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Prashant Tiwari,Mohit Yadav,Anita Bisht,Mukesh Chaudhary,Gurgaon,-,-
+GRM-JCP,GUR,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Prashant Tiwari,Mohit Yadav,Anita Bisht,Shreekant Sharma,Gurgaon,-,-
+GRM-MMC,GUR,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Prashant Tiwari,Mohit Yadav,Anita Bisht,Shreekant Sharma,Gurgaon,-,-
+GRM-MNS,GUR,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Prashant Tiwari,Mohit Yadav,Anita Bisht,Shreekant Sharma,Gurgaon,-,-
+GRM-MVR,GRM,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Prashant Tiwari,Mohit Yadav,Anita Bisht,Mukesh Chaudhary,Gurgaon,-,-
+GRM-NRC,GUR,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Prashant Tiwari,Mohit Yadav,Anita Bisht,Shreekant Sharma,Gurgaon,-,-
+GRM-PCT,GUR,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Prashant Tiwari,Mohit Yadav,Anita Bisht,Shreekant Sharma,Gurgaon,-,-
+GRM-PLV,GRM,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Prashant Tiwari,Mohit Yadav,Anita Bisht,Mukesh Chaudhary,Gurgaon,-,-
+GRM-RJP,GRM,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Prashant Tiwari,Mohit Yadav,Anita Bisht,Mukesh Chaudhary,Gurgaon,-,-
+GRM-RPK,GUR,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Prashant Tiwari,Mohit Yadav,Anita Bisht,Shreekant Sharma,Gurgaon,-,-
+GRM-SBL,GRM,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Prashant Tiwari,Mohit Yadav,Anita Bisht,Mukesh Chaudhary,Gurgaon,-,-
+GRM-SCT,GRM,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Prashant Tiwari,Mohit Yadav,Anita Bisht,Mukesh Chaudhary,Gurgaon,-,-
+GRM-SMP,GUR,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Prashant Tiwari,Mohit Yadav,Anita Bisht,Shreekant Sharma,Gurgaon,-,-
+GRM-SRL,GRM,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Prashant Tiwari,Mohit Yadav,Anita Bisht,Mukesh Chaudhary,Gurgaon,-,-
+GRM-SVP,GUR,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Prashant Tiwari,Mohit Yadav,Anita Bisht,Shreekant Sharma,Gurgaon,-,-
+GRM-SVR,GRM,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Prashant Tiwari,Mohit Yadav,Anita Bisht,Mukesh Chaudhary,Gurgaon,-,-
+GRM-TIK,GUR,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Prashant Tiwari,Mohit Yadav,Anita Bisht,Shreekant Sharma,Gurgaon,-,-
+GRM-TUP,GUR,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Prashant Tiwari,Mohit Yadav,Anita Bisht,Shreekant Sharma,Gurgaon,-,-
+GRM-UBL,GUR,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Prashant Tiwari,Mohit Yadav,Anita Bisht,Shreekant Sharma,Gurgaon,-,-
+GRM-UDV,GRM,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Prashant Tiwari,Mohit Yadav,Anita Bisht,Mukesh Chaudhary,Gurgaon,-,-
+GRM-WRD,GRM,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Prashant Tiwari,Mohit Yadav,Anita Bisht,Mukesh Chaudhary,Gurgaon,-,-
+GUI,GUI,ML-DC,South,South,Venkatraj Shanmugam,Gowri Shankar,Prem Kumar,Shirish Ramesh Janai,Abdul Kuthush,Vishista MV,Vijay,Kather Basha H,Chennai,-,-
+GUI-ADM,GUI,Dexter,South,South,Venkatraj Shanmugam,Gowri Shankar,Prem Kumar,Shirish Ramesh Janai,Abdul Kuthush,Vishista MV,Vijay,Kather Basha H,Chennai,-,-
+GUI-ADY,GUI,Dexter,South,South,Venkatraj Shanmugam,Gowri Shankar,Prem Kumar,Shirish Ramesh Janai,Abdul Kuthush,Vishista MV,Vijay,Kather Basha H,Chennai,-,-
+GUI-ALR,GUI,Dexter,South,South,Venkatraj Shanmugam,Gowri Shankar,Prem Kumar,Shirish Ramesh Janai,Abdul Kuthush,Vishista MV,Vijay,Kather Basha H,Chennai,-,-
+GUI-KKR,GUI,Dexter,South,South,Venkatraj Shanmugam,Gowri Shankar,Prem Kumar,Shirish Ramesh Janai,Abdul Kuthush,Vishista MV,Vijay,Kather Basha H,Chennai,-,-
+GUI-MLV,GUI,Dexter,South,South,Venkatraj Shanmugam,Gowri Shankar,Prem Kumar,Shirish Ramesh Janai,Abdul Kuthush,Vishista MV,Vijay,Kather Basha H,Chennai,-,-
+GUI-MPK,GUI,Dexter,South,South,Venkatraj Shanmugam,Gowri Shankar,Prem Kumar,Shirish Ramesh Janai,Abdul Kuthush,Vishista MV,Vijay,Kather Basha H,Chennai,-,-
+GUI-TNR,GUI,Dexter,South,South,Venkatraj Shanmugam,Gowri Shankar,Prem Kumar,Shirish Ramesh Janai,Abdul Kuthush,Vishista MV,Vijay,Kather Basha H,Chennai,-,-
+GUI-VEL,GUI,Dexter,South,South,Venkatraj Shanmugam,Gowri Shankar,Prem Kumar,Shirish Ramesh Janai,Abdul Kuthush,Vishista MV,Vijay,Kather Basha H,Chennai,-,-
+GUR,GUR,ML-DC,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Prashant Tiwari,Mohit Yadav,Anita Bisht,Shreekant Sharma,Gurgaon,-,-
+GUR-CBG,GUR,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Prashant Tiwari,Mohit Yadav,Anita Bisht,Shreekant Sharma,Gurgaon,-,-
+GUR-CKR,GRM,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Prashant Tiwari,Mohit Yadav,Anita Bisht,Mukesh Chaudhary,Gurgaon,-,-
+GUR-MGD,GUR,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Prashant Tiwari,Mohit Yadav,Anita Bisht,Shreekant Sharma,Gurgaon,-,-
+GUR-NPR,GUR,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Prashant Tiwari,Mohit Yadav,Anita Bisht,Shreekant Sharma,Gurgaon,-,-
+GUR-SNC,GUR,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Prashant Tiwari,Mohit Yadav,Anita Bisht,Shreekant Sharma,Gurgaon,-,-
+GUR-SUL,GRM,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Prashant Tiwari,Mohit Yadav,Anita Bisht,Mukesh Chaudhary,Gurgaon,-,-
+GUW-REH,GAU,Dexter,East,Central,Amit Kumar Singh,Aman Kumar,Parag Kashyap,Wamiq Wadood,Farhan Khan,Saket Kumar,Mousumi,Pankaj Talukdar,Guwahati,-,-
+GWL,GWL,ML-DC,West,North,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Sunil Giri,Gwalior,-,-
+GWL-LSK,GWL,Dexter,West,North,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Sunil Giri,Gwalior,-,-
+GWL-MOR,GWL,Dexter,West,North,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Sunil Giri,Gwalior,-,-
+GWT-BOE,GRG,Dexter,West,Central,Rohit Pujary,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Nawed Quazi,Siddharth Rajput,Mayur Joshi,Sanjay Waghmare,Mumbai,-,-
+GWT-GGE,GRG,Dexter,West,Central,Rohit Pujary,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Nawed Quazi,Siddharth Rajput,Mayur Joshi,Sanjay Waghmare,Mumbai,-,-
+GWT-LKW,GRG,Dexter,West,Central,Rohit Pujary,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Nawed Quazi,Siddharth Rajput,Mayur Joshi,Sanjay Waghmare,Mumbai,-,-
+GWT-MAD,GRG,Dexter,West,Central,Rohit Pujary,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Nawed Quazi,Siddharth Rajput,Mayur Joshi,Sanjay Waghmare,Mumbai,-,-
+GWT-TVG,GRG,Dexter,West,Central,Rohit Pujary,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Nawed Quazi,Siddharth Rajput,Mayur Joshi,Sanjay Waghmare,Mumbai,-,-
+GZB,GZB,ML-DC,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Satish Chandra,Ghaziabad,-,-
+GZB-AKD,GZB,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Satish Chandra,Ghaziabad,-,-
+GZB-ATS,GZB,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Satish Chandra,Ghaziabad,-,-
+GZB-BLD,GZB,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Satish Chandra,Ghaziabad,-,-
+GZB-CRS,GZB,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Satish Chandra,Ghaziabad,-,-
+GZB-EXT,GZB,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Satish Chandra,Ghaziabad,-,-
+GZB-GPM,GZB,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Satish Chandra,Ghaziabad,-,-
+GZB-LKU,GZB,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Satish Chandra,Ghaziabad,-,-
+GZB-LNI,GZB,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Satish Chandra,Ghaziabad,-,-
+GZB-MDR,GZB,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Satish Chandra,Ghaziabad,-,-
+GZB-NDM,GZB,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Satish Chandra,Ghaziabad,-,-
+GZB-NGR,GZB,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Satish Chandra,Ghaziabad,-,-
+GZB-NTK,GZB,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Satish Chandra,Ghaziabad,-,-
+GZB-PHD,GZB,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Satish Chandra,Ghaziabad,-,-
+GZB-RJB,GZB,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Satish Chandra,Ghaziabad,-,-
+GZB-RMP,GZB,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Satish Chandra,Ghaziabad,-,-
+GZB-RPG,GZB,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Satish Chandra,Ghaziabad,-,-
+GZB-SMR,GZB,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Satish Chandra,Ghaziabad,-,-
+GZB-SST,GZB,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Satish Chandra,Ghaziabad,-,-
+GZB-STD,GZB,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Satish Chandra,Ghaziabad,-,-
+GZB-VJR,GZB,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Satish Chandra,Ghaziabad,-,-
+GZB-VSD,GZB,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Satish Chandra,Ghaziabad,-,-
+GZB-VSL,GZB,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Satish Chandra,Ghaziabad,-,-
+HEB,HEB,ML-DC,South,South,Palaniappan V,K K Vishal,Martin A,Shirish Ramesh Janai,Vinay K,Vishista MV,Vijay,Shivaraj K,Bangalore,-,-
+HEB-DEV,HEB,Dexter,South,South,Palaniappan V,K K Vishal,Martin A,Shirish Ramesh Janai,Vinay K,Vishista MV,Vijay,Shivaraj K,Bangalore,-,-
+HEB-KTN,HEB,Dexter,South,South,Palaniappan V,K K Vishal,Martin A,Shirish Ramesh Janai,Vinay K,Vishista MV,Vijay,Shivaraj K,Bangalore,-,-
+HEB-MPL,HEB,Dexter,South,South,Palaniappan V,K K Vishal,Martin A,Shirish Ramesh Janai,Vinay K,Vishista MV,Vijay,Shivaraj K,Bangalore,-,-
+HEB-PNT,HEB,Dexter,South,South,Palaniappan V,K K Vishal,Martin A,Shirish Ramesh Janai,Vinay K,Vishista MV,Vijay,Shivaraj K,Bangalore,-,-
+HEB-SJN,HEB,Dexter,South,South,Palaniappan V,K K Vishal,Martin A,Shirish Ramesh Janai,Vinay K,Vishista MV,Vijay,Shivaraj K,Bangalore,-,-
+HEB-VNP,HEB,Dexter,South,South,Palaniappan V,K K Vishal,Martin A,Shirish Ramesh Janai,Vinay K,Vishista MV,Vijay,Shivaraj K,Bangalore,-,-
+HEB-YEL,HEB,Dexter,South,South,Palaniappan V,K K Vishal,Martin A,Shirish Ramesh Janai,Vinay K,Vishista MV,Vijay,Shivaraj K,Bangalore,-,-
+HEB-YNT,HEB,Dexter,South,South,Palaniappan V,K K Vishal,Martin A,Shirish Ramesh Janai,Vinay K,Vishista MV,Vijay,Shivaraj K,Bangalore,-,-
+HSR,HSR,ML-DC,South,South,Palaniappan V,Puneeth TU,Martin A,Shirish Ramesh Janai,Prabhakaran J,Vishista MV,Vijay,Sunil Kumar B,Bangalore,-,-
+HSR-BTM,HSR,Dexter,South,South,Palaniappan V,Puneeth TU,Martin A,Shirish Ramesh Janai,Prabhakaran J,Vishista MV,Vijay,Sunil Kumar B,Bangalore,-,-
+HSR-DEV,HSR,Dexter,South,South,Palaniappan V,Puneeth TU,Martin A,Shirish Ramesh Janai,Prabhakaran J,Vishista MV,Vijay,Sunil Kumar B,Bangalore,-,-
+HSR-GBP,HSR,Dexter,South,South,Palaniappan V,Puneeth TU,Martin A,Shirish Ramesh Janai,Prabhakaran J,Vishista MV,Vijay,Sunil Kumar B,Bangalore,-,-
+HSR-HRL,HSR,Dexter,South,South,Palaniappan V,Puneeth TU,Martin A,Shirish Ramesh Janai,Prabhakaran J,Vishista MV,Vijay,Sunil Kumar B,Bangalore,-,-
+HSR-KDU,HSR,Dexter,South,South,Palaniappan V,Puneeth TU,Martin A,Shirish Ramesh Janai,Prabhakaran J,Vishista MV,Vijay,Sunil Kumar B,Bangalore,-,-
+HSR-SEV,HSR,Dexter,South,South,Palaniappan V,Puneeth TU,Martin A,Shirish Ramesh Janai,Prabhakaran J,Vishista MV,Vijay,Sunil Kumar B,Bangalore,-,-
+HSR-SUM,HSR,Dexter,South,South,Palaniappan V,Puneeth TU,Martin A,Shirish Ramesh Janai,Prabhakaran J,Vishista MV,Vijay,Sunil Kumar B,Bangalore,-,-
+HWD-KPT,PCM,Dexter,West,Central,Mayur Joshi,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Akash Komatwar,Pune,-,-
+HWD-WKD,PCM,Dexter,West,Central,Mayur Joshi,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Akash Komatwar,Pune,-,-
+HWH-BAL,BRT,Dexter,East,Central,Soumen Biswas,Subir Poddar,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Chandreyee Kundu,Kolkata,-,-
+HWH-BAR,BRT,Dexter,East,Central,Soumen Biswas,Subir Poddar,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Chandreyee Kundu,Kolkata,-,-
+IDR,IDR,ML-DC,West,North,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Hitesh Sahu,Indore,-,-
+IDR-MLX,IDR,Dexter,West,North,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Hitesh Sahu,Indore,-,-
+IDR-PGR,IDR,Dexter,West,North,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Hitesh Sahu,Indore,-,-
+IDR-PLS,IDR,Dexter,West,North,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Hitesh Sahu,Indore,-,-
+IDR-PRS,IDR,Dexter,West,North,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Hitesh Sahu,Indore,-,-
+IDR-RAJ,IDR,Dexter,West,North,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Hitesh Sahu,Indore,-,-
+IDR-VJN,IDR,Dexter,West,North,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Hitesh Sahu,Indore,-,-
+INR-DNG,BND,Dexter,South,South,Palaniappan V,K K Vishal,Martin A,Shirish Ramesh Janai,Prabhakaran J,Vishista MV,Vijay,Shobanbabu S,Bangalore,-,-
+INR-DOM,BND,Dexter,South,South,Palaniappan V,K K Vishal,Martin A,Shirish Ramesh Janai,Prabhakaran J,Vishista MV,Vijay,Shobanbabu S,Bangalore,-,-
+INR-KAG,BND,Dexter,South,South,Palaniappan V,K K Vishal,Martin A,Shirish Ramesh Janai,Prabhakaran J,Vishista MV,Vijay,Shobanbabu S,Bangalore,-,-
+INR-MPL,BND,Dexter,South,South,Palaniappan V,K K Vishal,Martin A,Shirish Ramesh Janai,Prabhakaran J,Vishista MV,Vijay,Shobanbabu S,Bangalore,-,-
+INR-VBP,BND,Dexter,South,South,Palaniappan V,K K Vishal,Martin A,Shirish Ramesh Janai,Prabhakaran J,Vishista MV,Vijay,Shobanbabu S,Bangalore,-,-
+JAI,JAI,ML-DC,North,North,Tripurari Shankar,Rajesh Kumar,Pradeep Kothari,Jitender Mohanlal,Anil Rathour,Mohit Yadav,Anita Bisht,Vikas Singh Jodha,Jaipur,-,-
+JAI-ARJ,JAI,Dexter,North,North,Tripurari Shankar,Rajesh Kumar,Pradeep Kothari,Jitender Mohanlal,Anil Rathour,Mohit Yadav,Anita Bisht,Vikas Singh Jodha,Jaipur,-,-
+JAI-BHN,JAI,Dexter,North,North,Tripurari Shankar,Rajesh Kumar,Pradeep Kothari,Jitender Mohanlal,Anil Rathour,Mohit Yadav,Anita Bisht,Vikas Singh Jodha,Jaipur,-,-
+JAI-BJN,JAI,Dexter,North,North,Tripurari Shankar,Rajesh Kumar,Pradeep Kothari,Jitender Mohanlal,Anil Rathour,Mohit Yadav,Anita Bisht,Vikas Singh Jodha,Jaipur,-,-
+JAI-CHK,JAI,Dexter,North,North,Tripurari Shankar,Rajesh Kumar,Pradeep Kothari,Jitender Mohanlal,Anil Rathour,Mohit Yadav,Anita Bisht,Vikas Singh Jodha,Jaipur,-,-
+JAI-CIA,JAI,Dexter,North,North,Tripurari Shankar,Rajesh Kumar,Pradeep Kothari,Jitender Mohanlal,Anil Rathour,Mohit Yadav,Anita Bisht,Vikas Singh Jodha,Jaipur,-,-
+JAI-DPR,JAI,Dexter,North,North,Tripurari Shankar,Rajesh Kumar,Pradeep Kothari,Jitender Mohanlal,Anil Rathour,Mohit Yadav,Anita Bisht,Vikas Singh Jodha,Jaipur,-,-
+JAI-JGT,JAI,Dexter,North,North,Tripurari Shankar,Rajesh Kumar,Pradeep Kothari,Jitender Mohanlal,Anil Rathour,Mohit Yadav,Anita Bisht,Vikas Singh Jodha,Jaipur,-,-
+JAI-JHT,JAI,Dexter,North,North,Tripurari Shankar,Rajesh Kumar,Pradeep Kothari,Jitender Mohanlal,Anil Rathour,Mohit Yadav,Anita Bisht,Vikas Singh Jodha,Jaipur,-,-
+JAI-MRL,JAI,Dexter,North,North,Tripurari Shankar,Rajesh Kumar,Pradeep Kothari,Jitender Mohanlal,Anil Rathour,Mohit Yadav,Anita Bisht,Vikas Singh Jodha,Jaipur,-,-
+JAI-PTR,JAI,Dexter,North,North,Tripurari Shankar,Rajesh Kumar,Pradeep Kothari,Jitender Mohanlal,Anil Rathour,Mohit Yadav,Anita Bisht,Vikas Singh Jodha,Jaipur,-,-
+JAI-RPK,JAI,Dexter,North,North,Tripurari Shankar,Rajesh Kumar,Pradeep Kothari,Jitender Mohanlal,Anil Rathour,Mohit Yadav,Anita Bisht,Vikas Singh Jodha,Jaipur,-,-
+JAI-SGN,JAI,Dexter,North,North,Tripurari Shankar,Rajesh Kumar,Pradeep Kothari,Jitender Mohanlal,Anil Rathour,Mohit Yadav,Anita Bisht,Vikas Singh Jodha,Jaipur,-,-
+JAI-SHM,JAI,Dexter,North,North,Tripurari Shankar,Rajesh Kumar,Pradeep Kothari,Jitender Mohanlal,Anil Rathour,Mohit Yadav,Anita Bisht,Vikas Singh Jodha,Jaipur,-,-
+JAI-SHR,JAI,Dexter,North,North,Tripurari Shankar,Rajesh Kumar,Pradeep Kothari,Jitender Mohanlal,Anil Rathour,Mohit Yadav,Anita Bisht,Vikas Singh Jodha,Jaipur,-,-
+JAI-SID,JAI,Dexter,North,North,Tripurari Shankar,Rajesh Kumar,Pradeep Kothari,Jitender Mohanlal,Anil Rathour,Mohit Yadav,Anita Bisht,Vikas Singh Jodha,Jaipur,-,-
+JAI-VSH,JAI,Dexter,North,North,Tripurari Shankar,Rajesh Kumar,Pradeep Kothari,Jitender Mohanlal,Anil Rathour,Mohit Yadav,Anita Bisht,Vikas Singh Jodha,Jaipur,-,-
+JBL,JBL,Dexter,West,West,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Jitendra Kumar Sharma,Jabalpur,Clawback,-
+JDH,JDH,ML-DC,North,North,Tripurari Shankar,Sourabh Bose,Pradeep Kothari,Jitender Mohanlal,Sudhanshu Ranjan,Mohit Yadav,Anita Bisht,Kapil Upadhyay,Jodhpur,-,-
+JDH-BSN,JDH,Dexter,North,North,Tripurari Shankar,Sourabh Bose,Pradeep Kothari,Jitender Mohanlal,Sudhanshu Ranjan,Mohit Yadav,Anita Bisht,Kapil Upadhyay,Jodhpur,-,-
+JDH-KNN,JDH,Dexter,North,North,Tripurari Shankar,Sourabh Bose,Pradeep Kothari,Jitender Mohanlal,Sudhanshu Ranjan,Mohit Yadav,Anita Bisht,Kapil Upadhyay,Jodhpur,-,-
+JDH-SDR,JDH,Dexter,North,North,Tripurari Shankar,Sourabh Bose,Pradeep Kothari,Jitender Mohanlal,Sudhanshu Ranjan,Mohit Yadav,Anita Bisht,Kapil Upadhyay,Jodhpur,-,-
+JLD,JLD,ML-DC,North,North,Tilak Raj,Somvir Dalal,Loveleen Singh,Jitender Mohanlal,Surya Kant Shakya,Mohit Yadav,Anita Bisht,Neetu Rai,Jalandher,-,-
+JLD-AKN,JLD,Dexter,North,North,Tilak Raj,Somvir Dalal,Loveleen Singh,Jitender Mohanlal,Surya Kant Shakya,Mohit Yadav,Anita Bisht,Neetu Rai,Jalandher,-,-
+JLD-BST,JLD,Dexter,North,North,Tilak Raj,Somvir Dalal,Loveleen Singh,Jitender Mohanlal,Surya Kant Shakya,Mohit Yadav,Anita Bisht,Neetu Rai,Jalandher,-,-
+JMD,JMD,ML-DC,East,Central,Nilesh Kumar Singh,Rajesh Kumar Singh,Girish Chand,Wamiq Wadood,Irshad Razi,Saket Kumar,Mousumi,Pragyadeep Kumar Sharma,Jamshedpur,-,-
+JMD-BPR,JMD,Dexter,East,Central,Nilesh Kumar Singh,Rajesh Kumar Singh,Girish Chand,Wamiq Wadood,Irshad Razi,Saket Kumar,Mousumi,Pragyadeep Kumar Sharma,Jamshedpur,-,-
+JMD-GOL,JMD,Dexter,East,Central,Nilesh Kumar Singh,Rajesh Kumar Singh,Girish Chand,Wamiq Wadood,Irshad Razi,Saket Kumar,Mousumi,Pragyadeep Kumar Sharma,Jamshedpur,-,-
+JMD-SON,JMD,Dexter,East,Central,Nilesh Kumar Singh,Rajesh Kumar Singh,Girish Chand,Wamiq Wadood,Irshad Razi,Saket Kumar,Mousumi,Pragyadeep Kumar Sharma,Jamshedpur,-,-
+JMD-TUI,JMD,Dexter,East,Central,Nilesh Kumar Singh,Rajesh Kumar Singh,Girish Chand,Wamiq Wadood,Irshad Razi,Saket Kumar,Mousumi,Pragyadeep Kumar Sharma,Jamshedpur,-,-
+JMU,JMU,ML-DC,North,North,Divya Mohan Kaushik,Amit Naithani,Loveleen Singh,Jitender Mohanlal,Surya Kant Shakya,Mohit Yadav,Anita Bisht,Gaurav Sharma,Jammu,-,-
+JMU-BSH,JMU,Dexter,North,North,Divya Mohan Kaushik,Amit Naithani,Loveleen Singh,Jitender Mohanlal,Surya Kant Shakya,Mohit Yadav,Anita Bisht,Gaurav Sharma,Jammu,-,-
+JMU-CHH,JMU,Dexter,North,North,Divya Mohan Kaushik,Amit Naithani,Loveleen Singh,Jitender Mohanlal,Surya Kant Shakya,Mohit Yadav,Anita Bisht,Gaurav Sharma,Jammu,-,-
+JMU-PTN,JMU,Dexter,North,North,Divya Mohan Kaushik,Amit Naithani,Loveleen Singh,Jitender Mohanlal,Surya Kant Shakya,Mohit Yadav,Anita Bisht,Gaurav Sharma,Jammu,-,-
+JPN,JPN,ML-DC,South,South,Palaniappan V,Bharath A,Martin A,Shirish Ramesh Janai,Vinay K,Vishista MV,Vijay,Kiran Kumar S / Chandrashekhar R,Bangalore,-,-
+JPN-BDL,JPN,Dexter,South,South,Palaniappan V,Bharath A,Martin A,Shirish Ramesh Janai,Vinay K,Vishista MV,Vijay,Kiran Kumar S / Chandrashekhar R,Bangalore,-,-
+JPN-DSR,JPN,Dexter,South,South,Palaniappan V,Bharath A,Martin A,Shirish Ramesh Janai,Vinay K,Vishista MV,Vijay,Kiran Kumar S / Chandrashekhar R,Bangalore,-,-
+JPN-KUM,JPN,Dexter,South,South,Palaniappan V,Bharath A,Martin A,Shirish Ramesh Janai,Vinay K,Vishista MV,Vijay,Kiran Kumar S / Chandrashekhar R,Bangalore,-,-
+JPN-SAR,JPN,Dexter,South,South,Palaniappan V,Bharath A,Martin A,Shirish Ramesh Janai,Vinay K,Vishista MV,Vijay,Kiran Kumar S / Chandrashekhar R,Bangalore,-,-
+JPN-TGP,JPN,Dexter,South,South,Palaniappan V,Bharath A,Martin A,Shirish Ramesh Janai,Vinay K,Vishista MV,Vijay,Kiran Kumar S / Chandrashekhar R,Bangalore,-,-
+KDP-NNG,KDP-NNG,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Abdul Lathif,Abdul Lathif,Vijay,Madala Ajay Babu,Kadapa,Clawback,Clawback 1
+KKJ-ABL,SDL,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Divya,Aditya khurana,Anita Bisht,Saraswati Grover,Delhi,-,-
+KKJ-ASM,SDL,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Divya,Aditya khurana,Anita Bisht,Saraswati Grover,Delhi,-,-
+KKJ-JAT,SDL,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Divya,Aditya khurana,Anita Bisht,Saraswati Grover,Delhi,-,-
+KKJ-MDG,SDL,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Divya,Aditya khurana,Anita Bisht,Saraswati Grover,Delhi,-,-
+KKJ-SRV,SDL,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Divya,Aditya khurana,Anita Bisht,Saraswati Grover,Delhi,-,-
+KKJ-ZKR,SDL,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Divya,Aditya khurana,Anita Bisht,Saraswati Grover,Delhi,-,-
+KLN,KLN,ML-DC,West,Central,Mayur Joshi,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Gitika Upadhyay,Pranay Rajas,Mayur Joshi,Chiranjeev Gunjal,Pune,-,-
+KLN-AMN,KLN,Dexter,West,Central,Mayur Joshi,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Gitika Upadhyay,Pranay Rajas,Mayur Joshi,Chiranjeev Gunjal,Pune,-,-
+KLN-CAM,KLN,Dexter,West,Central,Mayur Joshi,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Gitika Upadhyay,Pranay Rajas,Mayur Joshi,Chiranjeev Gunjal,Pune,-,-
+KLN-CDN,KLN,Dexter,West,Central,Mayur Joshi,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Gitika Upadhyay,Pranay Rajas,Mayur Joshi,Chiranjeev Gunjal,Pune,-,-
+KLN-CHN,KLN,Dexter,West,Central,Mayur Joshi,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Gitika Upadhyay,Pranay Rajas,Mayur Joshi,Chiranjeev Gunjal,Pune,-,-
+KLN-GON,KLN,Dexter,West,Central,Mayur Joshi,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Gitika Upadhyay,Pranay Rajas,Mayur Joshi,Chiranjeev Gunjal,Pune,-,-
+KLN-KON,KLN,Dexter,West,Central,Mayur Joshi,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Gitika Upadhyay,Pranay Rajas,Mayur Joshi,Chiranjeev Gunjal,Pune,-,-
+KLN-LGN,KLN,Dexter,West,Central,Mayur Joshi,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Gitika Upadhyay,Pranay Rajas,Mayur Joshi,Chiranjeev Gunjal,Pune,-,-
+KLN-LOH,KLN,Dexter,West,Central,Mayur Joshi,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Gitika Upadhyay,Pranay Rajas,Mayur Joshi,Chiranjeev Gunjal,Pune,-,-
+KLN-MDA,KLN,Dexter,West,Central,Mayur Joshi,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Gitika Upadhyay,Pranay Rajas,Mayur Joshi,Chiranjeev Gunjal,Pune,-,-
+KLN-MNJ,KLN,Dexter,West,Central,Mayur Joshi,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Gitika Upadhyay,Pranay Rajas,Mayur Joshi,Chiranjeev Gunjal,Pune,-,-
+KLN-MUN,KLN,Dexter,West,Central,Mayur Joshi,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Gitika Upadhyay,Pranay Rajas,Mayur Joshi,Chiranjeev Gunjal,Pune,-,-
+KLN-TGR,KLN,Dexter,West,Central,Mayur Joshi,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Gitika Upadhyay,Pranay Rajas,Mayur Joshi,Chiranjeev Gunjal,Pune,-,-
+KLN-UND,KLN,Dexter,West,Central,Mayur Joshi,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Gitika Upadhyay,Pranay Rajas,Mayur Joshi,Chiranjeev Gunjal,Pune,-,-
+KLN-WAG,KLN,Dexter,West,Central,Mayur Joshi,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Gitika Upadhyay,Pranay Rajas,Mayur Joshi,Chiranjeev Gunjal,Pune,-,-
+KLN-WAN,KLN,Dexter,West,Central,Mayur Joshi,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Gitika Upadhyay,Pranay Rajas,Mayur Joshi,Chiranjeev Gunjal,Pune,-,-
+KML,KML,ML-DC,South,South,Palaniappan V,Karthikeyan P,Martin A,Shirish Ramesh Janai,Prabhakaran J,Vishista MV,Vijay,M Gopikarthick,Bangalore,-,-
+KML-CRB,KML,Dexter,South,South,Palaniappan V,Karthikeyan P,Martin A,Shirish Ramesh Janai,Prabhakaran J,Vishista MV,Vijay,M Gopikarthick,Bangalore,-,-
+KML-KHB,KML,Dexter,South,South,Palaniappan V,Karthikeyan P,Martin A,Shirish Ramesh Janai,Prabhakaran J,Vishista MV,Vijay,M Gopikarthick,Bangalore,-,-
+KML-SAM,KML,Dexter,South,South,Palaniappan V,Karthikeyan P,Martin A,Shirish Ramesh Janai,Prabhakaran J,Vishista MV,Vijay,M Gopikarthick,Bangalore,-,-
+KML-WIP,KML,Dexter,South,South,Palaniappan V,Karthikeyan P,Martin A,Shirish Ramesh Janai,Prabhakaran J,Vishista MV,Vijay,M Gopikarthick,Bangalore,-,-
+KMP,KMP,ML-DC,East,Central,Amit Kumar Singh,Aman Kumar,Parag Kashyap,Wamiq Wadood,Farhan Khan,Saket Kumar,Mousumi,Anish Goswami,Guwahati,-,-
+KMP-AMI,KMP,Dexter,East,Central,Amit Kumar Singh,Aman Kumar,Parag Kashyap,Wamiq Wadood,Farhan Khan,Saket Kumar,Mousumi,Anish Goswami,Guwahati,-,-
+KMP-ATH,KMP,Dexter,East,Central,Amit Kumar Singh,Aman Kumar,Parag Kashyap,Wamiq Wadood,Farhan Khan,Saket Kumar,Mousumi,Anish Goswami,Guwahati,-,-
+KMP-DHA,KMP,Dexter,East,Central,Amit Kumar Singh,Aman Kumar,Parag Kashyap,Wamiq Wadood,Farhan Khan,Saket Kumar,Mousumi,Anish Goswami,Guwahati,-,-
+KMP-GOT,KMP,Dexter,East,Central,Amit Kumar Singh,Aman Kumar,Parag Kashyap,Wamiq Wadood,Farhan Khan,Saket Kumar,Mousumi,Anish Goswami,Guwahati,-,-
+KNP,KNP,ML-DC,North,North,Prasoon Yadav,Aditya Kumar Jha,Manoj Harsh,Jitender Mohanlal,Sudhanshu Ranjan,Mohit Yadav,Anita Bisht,Manisha Singh,Kanpur,-,-
+KNP-ACN,KNP,Dexter,North,North,Prasoon Yadav,Aditya Kumar Jha,Manoj Harsh,Jitender Mohanlal,Sudhanshu Ranjan,Mohit Yadav,Anita Bisht,Manisha Singh,Kanpur,-,-
+KNP-IDR,KNP,Dexter,North,North,Prasoon Yadav,Aditya Kumar Jha,Manoj Harsh,Jitender Mohanlal,Sudhanshu Ranjan,Mohit Yadav,Anita Bisht,Manisha Singh,Kanpur,-,-
+KNP-KLN,KNP,Dexter,North,North,Prasoon Yadav,Aditya Kumar Jha,Manoj Harsh,Jitender Mohanlal,Sudhanshu Ranjan,Mohit Yadav,Anita Bisht,Manisha Singh,Kanpur,-,-
+KNP-PLB,KNP,Dexter,North,North,Prasoon Yadav,Aditya Kumar Jha,Manoj Harsh,Jitender Mohanlal,Sudhanshu Ranjan,Mohit Yadav,Anita Bisht,Manisha Singh,Kanpur,-,-
+KNP-RTN,KNP,Dexter,North,North,Prasoon Yadav,Aditya Kumar Jha,Manoj Harsh,Jitender Mohanlal,Sudhanshu Ranjan,Mohit Yadav,Anita Bisht,Manisha Singh,Kanpur,-,-
+KNP-SPN,KNP,Dexter,North,North,Prasoon Yadav,Aditya Kumar Jha,Manoj Harsh,Jitender Mohanlal,Sudhanshu Ranjan,Mohit Yadav,Anita Bisht,Manisha Singh,Kanpur,-,-
+KNP-YSN,KNP,Dexter,North,North,Prasoon Yadav,Aditya Kumar Jha,Manoj Harsh,Jitender Mohanlal,Sudhanshu Ranjan,Mohit Yadav,Anita Bisht,Manisha Singh,Kanpur,-,-
+KON,KON,ML-DC,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Abdul Lathif,Abdul Lathif,Vijay,M Sampath Kumar / Kallam Harshavardhanreddy,Hyderabad,-,-
+KON-AMP,KON,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Abdul Lathif,Abdul Lathif,Vijay,M Sampath Kumar / Kallam Harshavardhanreddy,Hyderabad,-,-
+KON-BAN,KON,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Abdul Lathif,Abdul Lathif,Vijay,M Sampath Kumar / Kallam Harshavardhanreddy,Hyderabad,-,-
+KON-BNM,KON,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Abdul Lathif,Abdul Lathif,Vijay,M Sampath Kumar / Kallam Harshavardhanreddy,Hyderabad,-,-
+KON-DBC,KON,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Abdul Lathif,Abdul Lathif,Vijay,M Sampath Kumar / Kallam Harshavardhanreddy,Hyderabad,-,-
+KON-GPL,KON,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Abdul Lathif,Abdul Lathif,Vijay,M Sampath Kumar / Kallam Harshavardhanreddy,Hyderabad,-,-
+KON-HCL,KON,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Abdul Lathif,Abdul Lathif,Vijay,M Sampath Kumar / Kallam Harshavardhanreddy,Hyderabad,-,-
+KON-HCT,KON,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Abdul Lathif,Abdul Lathif,Vijay,M Sampath Kumar / Kallam Harshavardhanreddy,Hyderabad,-,-
+KON-HMN,KON,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Abdul Lathif,Abdul Lathif,Vijay,M Sampath Kumar / Kallam Harshavardhanreddy,Hyderabad,-,-
+KON-HNR,KON,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Abdul Lathif,Abdul Lathif,Vijay,M Sampath Kumar / Kallam Harshavardhanreddy,Hyderabad,-,-
+KON-KJG,KON,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Abdul Lathif,Abdul Lathif,Vijay,M Sampath Kumar / Kallam Harshavardhanreddy,Hyderabad,-,-
+KON-KTG,KON,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Abdul Lathif,Abdul Lathif,Vijay,M Sampath Kumar / Kallam Harshavardhanreddy,Hyderabad,-,-
+KON-KVH,KON,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Abdul Lathif,Abdul Lathif,Vijay,M Sampath Kumar / Kallam Harshavardhanreddy,Hyderabad,-,-
+KON-MDP,KON,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Abdul Lathif,Abdul Lathif,Vijay,M Sampath Kumar / Kallam Harshavardhanreddy,Hyderabad,-,-
+KON-NAR,KON,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Abdul Lathif,Abdul Lathif,Vijay,M Sampath Kumar / Kallam Harshavardhanreddy,Hyderabad,-,-
+KON-NRG,KON,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Abdul Lathif,Abdul Lathif,Vijay,M Sampath Kumar / Kallam Harshavardhanreddy,Hyderabad,-,-
+KON-PNR,KON,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Abdul Lathif,Abdul Lathif,Vijay,M Sampath Kumar / Kallam Harshavardhanreddy,Hyderabad,-,-
+KON-TEL,KON,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Abdul Lathif,Abdul Lathif,Vijay,M Sampath Kumar / Kallam Harshavardhanreddy,Hyderabad,-,-
+KON-VNR,KON,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Abdul Lathif,Abdul Lathif,Vijay,M Sampath Kumar / Kallam Harshavardhanreddy,Hyderabad,-,-
+KON-WHF,KON,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Abdul Lathif,Abdul Lathif,Vijay,M Sampath Kumar / Kallam Harshavardhanreddy,Hyderabad,-,-
+KOT,KOT,ML-DC,North,North,Tripurari Shankar,Rajesh Kumar,Pradeep Kothari,Jitender Mohanlal,Sudhanshu Ranjan,Mohit Yadav,Anita Bisht,Trapti Singh Rathore,Kota,-,-
+KOT-MHV,KOT,Dexter,North,North,Tripurari Shankar,Rajesh Kumar,Pradeep Kothari,Jitender Mohanlal,Sudhanshu Ranjan,Mohit Yadav,Anita Bisht,Trapti Singh Rathore,Kota,-,-
+KOT-TLW,KOT,Dexter,North,North,Tripurari Shankar,Rajesh Kumar,Pradeep Kothari,Jitender Mohanlal,Sudhanshu Ranjan,Mohit Yadav,Anita Bisht,Trapti Singh Rathore,Kota,-,-
+KRN,KRN,Dexter,North,North,Satinder Singh,Jai Singh Dahiya,Pradeep Kothari,Jitender Mohanlal,Prashant Tiwari,Mohit Yadav,Anita Bisht,Sonu Kumar,Karnal,Clawback,Clawback 1
+LCK-CNT,LKO,Dexter,North,North,Prasoon Yadav,G Sarvani,Manoj Harsh,Jitender Mohanlal,Anil Sharma,Mohit Yadav,Anita Bisht,Anjana Gupta,Lucknow,-,-
+LCK-LDA,LKO,Dexter,North,North,Prasoon Yadav,G Sarvani,Manoj Harsh,Jitender Mohanlal,Anil Sharma,Mohit Yadav,Anita Bisht,Anjana Gupta,Lucknow,-,-
+LCK-RJP,LKO,Dexter,North,North,Prasoon Yadav,G Sarvani,Manoj Harsh,Jitender Mohanlal,Anil Sharma,Mohit Yadav,Anita Bisht,Anjana Gupta,Lucknow,-,-
+LCK-SRN,LKO,Dexter,North,North,Prasoon Yadav,G Sarvani,Manoj Harsh,Jitender Mohanlal,Anil Sharma,Mohit Yadav,Anita Bisht,Anjana Gupta,Lucknow,-,-
+LDH,LDH,ML-DC,North,North,Ishant Gupta,Somvir Dalal,Loveleen Singh,Jitender Mohanlal,Surya Kant Shakya,Mohit Yadav,Anita Bisht,Gaurav Kumar Bharyal,Ludhiana,-,-
+LDH-CVL,LDH,Dexter,North,North,Ishant Gupta,Somvir Dalal,Loveleen Singh,Jitender Mohanlal,Surya Kant Shakya,Mohit Yadav,Anita Bisht,Gaurav Kumar Bharyal,Ludhiana,-,-
+LDH-MTE,LDH,Dexter,North,North,Ishant Gupta,Somvir Dalal,Loveleen Singh,Jitender Mohanlal,Surya Kant Shakya,Mohit Yadav,Anita Bisht,Gaurav Kumar Bharyal,Ludhiana,-,-
+LDH-NCA,LDH,Dexter,North,North,Ishant Gupta,Somvir Dalal,Loveleen Singh,Jitender Mohanlal,Surya Kant Shakya,Mohit Yadav,Anita Bisht,Gaurav Kumar Bharyal,Ludhiana,-,-
+LDH-SPK,LDH,Dexter,North,North,Ishant Gupta,Somvir Dalal,Loveleen Singh,Jitender Mohanlal,Surya Kant Shakya,Mohit Yadav,Anita Bisht,Gaurav Kumar Bharyal,Ludhiana,-,-
+LKO,LKO,ML-DC,North,North,Prasoon Yadav,G Sarvani,Manoj Harsh,Jitender Mohanlal,Anil Sharma,Mohit Yadav,Anita Bisht,Anjana Gupta,Lucknow,-,-
+LKO-AJG,LKO,Dexter,North,North,Prasoon Yadav,G Sarvani,Manoj Harsh,Jitender Mohanlal,Anil Sharma,Mohit Yadav,Anita Bisht,Anjana Gupta,Lucknow,-,-
+LKO-ALG,LKO,Dexter,North,North,Prasoon Yadav,G Sarvani,Manoj Harsh,Jitender Mohanlal,Anil Sharma,Mohit Yadav,Anita Bisht,Anjana Gupta,Lucknow,-,-
+LKO-AMB,LKO,Dexter,North,North,Prasoon Yadav,G Sarvani,Manoj Harsh,Jitender Mohanlal,Anil Sharma,Mohit Yadav,Anita Bisht,Anjana Gupta,Lucknow,-,-
+LKO-BBD,LKO,Dexter,North,North,Prasoon Yadav,G Sarvani,Manoj Harsh,Jitender Mohanlal,Anil Sharma,Mohit Yadav,Anita Bisht,Anjana Gupta,Lucknow,-,-
+LKO-CHK,LKO,Dexter,North,North,Prasoon Yadav,G Sarvani,Manoj Harsh,Jitender Mohanlal,Anil Sharma,Mohit Yadav,Anita Bisht,Anjana Gupta,Lucknow,-,-
+LKO-CPR,LKO,Dexter,North,North,Prasoon Yadav,G Sarvani,Manoj Harsh,Jitender Mohanlal,Anil Sharma,Mohit Yadav,Anita Bisht,Anjana Gupta,Lucknow,-,-
+LKO-GMT,LKO,Dexter,North,North,Prasoon Yadav,G Sarvani,Manoj Harsh,Jitender Mohanlal,Anil Sharma,Mohit Yadav,Anita Bisht,Anjana Gupta,Lucknow,-,-
+LKO-GNR,LKO,Dexter,North,North,Prasoon Yadav,G Sarvani,Manoj Harsh,Jitender Mohanlal,Anil Sharma,Mohit Yadav,Anita Bisht,Anjana Gupta,Lucknow,-,-
+LKO-HAZ,LKO,Dexter,North,North,Prasoon Yadav,G Sarvani,Manoj Harsh,Jitender Mohanlal,Anil Sharma,Mohit Yadav,Anita Bisht,Anjana Gupta,Lucknow,-,-
+LKO-IND,LKO,Dexter,North,North,Prasoon Yadav,G Sarvani,Manoj Harsh,Jitender Mohanlal,Anil Sharma,Mohit Yadav,Anita Bisht,Anjana Gupta,Lucknow,-,-
+LKO-INR,LKO,Dexter,North,North,Prasoon Yadav,G Sarvani,Manoj Harsh,Jitender Mohanlal,Anil Sharma,Mohit Yadav,Anita Bisht,Anjana Gupta,Lucknow,-,-
+LKO-JNK,LKO,Dexter,North,North,Prasoon Yadav,G Sarvani,Manoj Harsh,Jitender Mohanlal,Anil Sharma,Mohit Yadav,Anita Bisht,Anjana Gupta,Lucknow,-,-
+LKO-MGR,LKO,Dexter,North,North,Prasoon Yadav,G Sarvani,Manoj Harsh,Jitender Mohanlal,Anil Sharma,Mohit Yadav,Anita Bisht,Anjana Gupta,Lucknow,-,-
+LKO-RBR,LKO,Dexter,North,North,Prasoon Yadav,G Sarvani,Manoj Harsh,Jitender Mohanlal,Anil Sharma,Mohit Yadav,Anita Bisht,Anjana Gupta,Lucknow,-,-
+LNW-BWT,GRG,Dexter,West,Central,Rohit Pujary,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Nawed Quazi,Siddharth Rajput,Mayur Joshi,Sanjay Waghmare,Mumbai,-,-
+LNW-JWT,GRG,Dexter,West,Central,Rohit Pujary,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Nawed Quazi,Siddharth Rajput,Mayur Joshi,Sanjay Waghmare,Mumbai,-,-
+LNW-SVP,GRG,Dexter,West,Central,Rohit Pujary,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Nawed Quazi,Siddharth Rajput,Mayur Joshi,Sanjay Waghmare,Mumbai,-,-
+LNW-VLP,GRG,Dexter,West,Central,Rohit Pujary,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Nawed Quazi,Siddharth Rajput,Mayur Joshi,Sanjay Waghmare,Mumbai,-,-
+LNW-VPW,GRG,Dexter,West,Central,Rohit Pujary,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Nawed Quazi,Siddharth Rajput,Mayur Joshi,Sanjay Waghmare,Mumbai,-,-
+LXR,LXR,ML-DC,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Ravindra Kumar,Aditya khurana,Anita Bisht,Akriti Ranjan / Manish Sharma,Delhi,-,-
+LXR-ASN,LXR,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Ravindra Kumar,Aditya khurana,Anita Bisht,Akriti Ranjan / Manish Sharma,Delhi,-,-
+LXR-AZD,LXR,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Ravindra Kumar,Aditya khurana,Anita Bisht,Akriti Ranjan / Manish Sharma,Delhi,-,-
+LXR-EVN,LXR,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Ravindra Kumar,Aditya khurana,Anita Bisht,Akriti Ranjan / Manish Sharma,Delhi,-,-
+LXR-GRL,LXR,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Ravindra Kumar,Aditya khurana,Anita Bisht,Akriti Ranjan / Manish Sharma,Delhi,-,-
+LXR-LPK,LXR,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Ravindra Kumar,Aditya khurana,Anita Bisht,Akriti Ranjan / Manish Sharma,Delhi,-,-
+LXR-MND,LXR,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Ravindra Kumar,Aditya khurana,Anita Bisht,Akriti Ranjan / Manish Sharma,Delhi,-,-
+LXR-PRV,LXR,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Ravindra Kumar,Aditya khurana,Anita Bisht,Akriti Ranjan / Manish Sharma,Delhi,-,-
+LXR-SGN,LXR,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Ravindra Kumar,Aditya khurana,Anita Bisht,Akriti Ranjan / Manish Sharma,Delhi,-,-
+LXR-SKP,LXR,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Ravindra Kumar,Aditya khurana,Anita Bisht,Akriti Ranjan / Manish Sharma,Delhi,-,-
+LXR-VSN,LXR,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Ravindra Kumar,Aditya khurana,Anita Bisht,Akriti Ranjan / Manish Sharma,Delhi,-,-
+LXR-WVN,LXR,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Ravindra Kumar,Aditya khurana,Anita Bisht,Akriti Ranjan / Manish Sharma,Delhi,-,-
+MAA-TTD,MAA-TTD,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Abdul Lathif,Abdul Lathif,Vijay,Madala Ajay Babu,Tirupati,Clawback,Clawback 1
+MAH,MAH,ML-DC,South,South,Palaniappan V,Karthikeyan P,Martin A,Shirish Ramesh Janai,Akash M,Vishista MV,Vijay,Sadashiva S,Bangalore,-,-
+MAH-AEC,MAH,Dexter,South,South,Palaniappan V,Karthikeyan P,Martin A,Shirish Ramesh Janai,Akash M,Vishista MV,Vijay,Sadashiva S,Bangalore,-,-
+MAH-APP,MAH,Dexter,South,South,Palaniappan V,Karthikeyan P,Martin A,Shirish Ramesh Janai,Akash M,Vishista MV,Vijay,Sadashiva S,Bangalore,-,-
+MAH-DDK,MAH,Dexter,South,South,Palaniappan V,Karthikeyan P,Martin A,Shirish Ramesh Janai,Akash M,Vishista MV,Vijay,Sadashiva S,Bangalore,-,-
+MAH-KAM,MAH,Dexter,South,South,Palaniappan V,Karthikeyan P,Martin A,Shirish Ramesh Janai,Akash M,Vishista MV,Vijay,Sadashiva S,Bangalore,-,-
+MAH-KMR,MAH,Dexter,South,South,Palaniappan V,Karthikeyan P,Martin A,Shirish Ramesh Janai,Akash M,Vishista MV,Vijay,Sadashiva S,Bangalore,-,-
+MAH-MNK,MAH,Dexter,South,South,Palaniappan V,Karthikeyan P,Martin A,Shirish Ramesh Janai,Akash M,Vishista MV,Vijay,Sadashiva S,Bangalore,-,-
+MAH-TBH,MAH,Dexter,South,South,Palaniappan V,Karthikeyan P,Martin A,Shirish Ramesh Janai,Akash M,Vishista MV,Vijay,Sadashiva S,Bangalore,-,-
+MAH-YMR,MAH,Dexter,South,South,Palaniappan V,Karthikeyan P,Martin A,Shirish Ramesh Janai,Akash M,Vishista MV,Vijay,Sadashiva S,Bangalore,-,-
+MBY-BHY,MBY,Dexter,West,Central,Rohit Pujary,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Nawed Quazi,Siddharth Rajput,Mayur Joshi,Mahadev Jadhav,Mumbai,-,-
+MBY-DHE,MBY,Dexter,West,Central,Rohit Pujary,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Nawed Quazi,Siddharth Rajput,Mayur Joshi,Mahadev Jadhav,Mumbai,-,-
+MBY-GSP,MBY,Dexter,West,Central,Rohit Pujary,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Nawed Quazi,Siddharth Rajput,Mayur Joshi,Mahadev Jadhav,Mumbai,-,-
+MBY-NAI,MBY,Dexter,West,Central,Rohit Pujary,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Nawed Quazi,Siddharth Rajput,Mayur Joshi,Mahadev Jadhav,Mumbai,-,-
+MBY-NSP,MBY,Dexter,West,Central,Rohit Pujary,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Nawed Quazi,Siddharth Rajput,Mayur Joshi,Mahadev Jadhav,Mumbai,-,-
+MBY-VIR,MBY,Dexter,West,Central,Rohit Pujary,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Nawed Quazi,Siddharth Rajput,Mayur Joshi,Mahadev Jadhav,Mumbai,-,-
+MCR-CHA,AMD,Dexter,West,North,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Dilip Yadav,Anant Brahmbhatt,Mayur Joshi,Vaibhav Kottawar,Ahmedabad,-,-
+MCR-MNI,AMD,Dexter,West,North,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Dilip Yadav,Anant Brahmbhatt,Mayur Joshi,Vaibhav Kottawar,Ahmedabad,-,-
+MCR-NRD,AMD,Dexter,West,North,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Dilip Yadav,Anant Brahmbhatt,Mayur Joshi,Vaibhav Kottawar,Ahmedabad,-,-
+MCR-ODH,AMD,Dexter,West,North,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Dilip Yadav,Anant Brahmbhatt,Mayur Joshi,Vaibhav Kottawar,Ahmedabad,-,-
+MCR-RAI,AMD,Dexter,West,North,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Dilip Yadav,Anant Brahmbhatt,Mayur Joshi,Vaibhav Kottawar,Ahmedabad,-,-
+MCR-SHA,AMD,Dexter,West,North,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Dilip Yadav,Anant Brahmbhatt,Mayur Joshi,Vaibhav Kottawar,Ahmedabad,-,-
+MEE,MEE,ML-DC,North,North,Akhilesh Singh,Rajan Singh Poswal,Manoj Harsh,Jitender Mohanlal,Divya,Mohit Yadav,Anita Bisht,Pobindra Kashyap,Meerut,-,-
+MEE-BPL,MEE,Dexter,North,North,Akhilesh Singh,Rajan Singh Poswal,Manoj Harsh,Jitender Mohanlal,Divya,Mohit Yadav,Anita Bisht,Pobindra Kashyap,Meerut,-,-
+MEE-MDN,MEE,Dexter,North,North,Akhilesh Singh,Rajan Singh Poswal,Manoj Harsh,Jitender Mohanlal,Divya,Mohit Yadav,Anita Bisht,Pobindra Kashyap,Meerut,-,-
+MEE-MDP,MEE,Dexter,North,North,Akhilesh Singh,Rajan Singh Poswal,Manoj Harsh,Jitender Mohanlal,Divya,Mohit Yadav,Anita Bisht,Pobindra Kashyap,Meerut,-,-
+MEE-MNR,MEE,Dexter,North,North,Akhilesh Singh,Rajan Singh Poswal,Manoj Harsh,Jitender Mohanlal,Divya,Mohit Yadav,Anita Bisht,Pobindra Kashyap,Meerut,-,-
+MHP,MHP,ML-DC,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Vikrant Pratap,Aditya khurana,Anita Bisht,Dharmender,Delhi,-,-
+MHP-JNP,MHP,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Vikrant Pratap,Aditya khurana,Anita Bisht,Dharmender,Delhi,-,-
+MHP-LDS,MHP,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Vikrant Pratap,Aditya khurana,Anita Bisht,Dharmender,Delhi,-,-
+MHP-PLD,MHP,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Vikrant Pratap,Aditya khurana,Anita Bisht,Dharmender,Delhi,-,-
+MKP-ANT,YSG,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Meghna,Abdul Lathif,Vijay,Matta Prema Kumar / B Praveen kumar,Hyderabad,-,-
+MKP-BPL,KON,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Abdul Lathif,Abdul Lathif,Vijay,M Sampath Kumar / Kallam Harshavardhanreddy,Hyderabad,-,-
+MKP-KHB,KON,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Abdul Lathif,Abdul Lathif,Vijay,M Sampath Kumar / Kallam Harshavardhanreddy,Hyderabad,-,-
+MKP-MIY,KON,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Abdul Lathif,Abdul Lathif,Vijay,M Sampath Kumar / Kallam Harshavardhanreddy,Hyderabad,-,-
+MKP-NIZ,KON,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Abdul Lathif,Abdul Lathif,Vijay,M Sampath Kumar / Kallam Harshavardhanreddy,Hyderabad,-,-
+MKP-PNK,KON,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Abdul Lathif,Abdul Lathif,Vijay,M Sampath Kumar / Kallam Harshavardhanreddy,Hyderabad,-,-
+MLR,MLR,ML-DC,South,South,Palaniappan V,K K Vishal,Martin A,Shirish Ramesh Janai,Akash M,Vishista MV,Vijay,Nagaraj K,Mangalore,-,-
+MLR-BMR,MLR,Dexter,South,South,Palaniappan V,K K Vishal,Martin A,Shirish Ramesh Janai,Akash M,Vishista MV,Vijay,Nagaraj K,Mangalore,-,-
+MLR-PAD,MLR,Dexter,South,South,Palaniappan V,K K Vishal,Martin A,Shirish Ramesh Janai,Akash M,Vishista MV,Vijay,Nagaraj K,Mangalore,-,-
+MOR,MOR,ML-DC,North,North,Amit Dixit,Rajan Singh Poswal,Manoj Harsh,Jitender Mohanlal,Anil Sharma,Mohit Yadav,Anita Bisht,Eram Bano,Moradabad,-,-
+MOR-KRN,MOR,Dexter,North,North,Amit Dixit,Rajan Singh Poswal,Manoj Harsh,Jitender Mohanlal,Anil Sharma,Mohit Yadav,Anita Bisht,Eram Bano,Moradabad,-,-
+MOR-PLN,MOR,Dexter,North,North,Amit Dixit,Rajan Singh Poswal,Manoj Harsh,Jitender Mohanlal,Anil Sharma,Mohit Yadav,Anita Bisht,Eram Bano,Moradabad,-,-
+MPR,MPR,ML-DC,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Vikrant Pratap,Aditya khurana,Anita Bisht,Susmita Chavan,Delhi,-,-
+MPR-HRN,MPR,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Vikrant Pratap,Aditya khurana,Anita Bisht,Susmita Chavan,Delhi,-,-
+MPR-KRM,MPR,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Vikrant Pratap,Aditya khurana,Anita Bisht,Susmita Chavan,Delhi,-,-
+MPR-NRV,MPR,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Vikrant Pratap,Aditya khurana,Anita Bisht,Susmita Chavan,Delhi,-,-
+MPR-NVG,MPR,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Vikrant Pratap,Aditya khurana,Anita Bisht,Susmita Chavan,Delhi,-,-
+MPR-PJB,MPR,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Vikrant Pratap,Aditya khurana,Anita Bisht,Susmita Chavan,Delhi,-,-
+MPR-TGN,MPR,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Vikrant Pratap,Aditya khurana,Anita Bisht,Susmita Chavan,Delhi,-,-
+MPR-TTR,MPR,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Vikrant Pratap,Aditya khurana,Anita Bisht,Susmita Chavan,Delhi,-,-
+MYQ,MYQ,ML-DC,South,South,Shiva Kumara,Ravi Kumara,Martin A,Shirish Ramesh Janai,Prabhakaran J,Vishista MV,Vijay,Sindhu N,Mysore,-,-
+MYQ-AGH,MYQ,Dexter,South,South,Shiva Kumara,Ravi Kumara,Martin A,Shirish Ramesh Janai,Prabhakaran J,Vishista MV,Vijay,Sindhu N,Mysore,-,-
+MYQ-NVR,MYQ,Dexter,South,South,Shiva Kumara,Ravi Kumara,Martin A,Shirish Ramesh Janai,Prabhakaran J,Vishista MV,Vijay,Sindhu N,Mysore,-,-
+MYQ-NZB,MYQ,Dexter,South,South,Shiva Kumara,Ravi Kumara,Martin A,Shirish Ramesh Janai,Prabhakaran J,Vishista MV,Vijay,Sindhu N,Mysore,-,-
+MYQ-UDG,MYQ,Dexter,South,South,Shiva Kumara,Ravi Kumara,Martin A,Shirish Ramesh Janai,Prabhakaran J,Vishista MV,Vijay,Sindhu N,Mysore,-,-
+MYQ-VJN,MYQ,Dexter,South,South,Shiva Kumara,Ravi Kumara,Martin A,Shirish Ramesh Janai,Prabhakaran J,Vishista MV,Vijay,Sindhu N,Mysore,-,-
+NDA,NDA,ML-DC,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Omender Singh,Noida,-,-
+NDA-ACR,GND,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Omender Singh,Greater Noida,-,-
+NDA-AGR,GND,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Omender Singh,Greater Noida,-,-
+NDA-ATT,NDA,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Omender Singh,Noida,-,-
+NDA-AWO,GND,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Omender Singh,Greater Noida,-,-
+NDA-BSK,NDA,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Omender Singh,Noida,-,-
+NDA-BSP,NDA,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Omender Singh,Noida,-,-
+NDA-BTA,GND,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Omender Singh,Greater Noida,-,-
+NDA-CHV,NDA,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Omender Singh,Noida,-,-
+NDA-GCD,NDA,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Omender Singh,Noida,-,-
+NDA-GCT,NDA,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Omender Singh,Noida,-,-
+NDA-GHA,GND,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Omender Singh,Greater Noida,-,-
+NDA-GUR,NDA,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Omender Singh,Noida,-,-
+NDA-HBT,NDA,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Omender Singh,Noida,-,-
+NDA-HDP,NDA,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Omender Singh,Noida,-,-
+NDA-HRA,NDA,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Omender Singh,Noida,-,-
+NDA-JHP,NDA,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Omender Singh,Noida,-,-
+NDA-JVR,GND,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Omender Singh,Greater Noida,-,-
+NDA-KDA,NDA,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Omender Singh,Noida,-,-
+NDA-LHA,NDA,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Omender Singh,Noida,-,-
+NDA-MAN,NDA,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Omender Singh,Noida,-,-
+NDA-MMR,NDA,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Omender Singh,Noida,-,-
+NDA-NGL,GND,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Omender Singh,Greater Noida,-,-
+NDA-NTR,NDA,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Omender Singh,Noida,-,-
+NDA-NWD,NDA,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Omender Singh,Noida,-,-
+NDA-RGR,NDA,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Omender Singh,Noida,-,-
+NDA-SBD,NDA,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Omender Singh,Noida,-,-
+NDA-SDR,NDA,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Omender Singh,Noida,-,-
+NDA-SHI,GND,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Omender Singh,Greater Noida,-,-
+NDA-SJR,GND,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Omender Singh,Greater Noida,-,-
+NDA-SPR,GND,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Omender Singh,Greater Noida,-,-
+NDA-SRH,NDA,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Omender Singh,Noida,-,-
+NDA-WJD,NDA,Dexter,North,North,Shekhar Choudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Megha,Mohit Yadav,Anita Bisht,Omender Singh,Noida,-,-
+NDL,NDL,ML-DC,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Ravindra Kumar,Aditya khurana,Anita Bisht,Rabikant Mishra,Delhi,-,-
+NDL-ADC,NDL,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Ravindra Kumar,Aditya khurana,Anita Bisht,Rabikant Mishra,Delhi,-,-
+NDL-BDV,NDL,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Ravindra Kumar,Aditya khurana,Anita Bisht,Rabikant Mishra,Delhi,-,-
+NDL-BRR,NDL,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Ravindra Kumar,Aditya khurana,Anita Bisht,Rabikant Mishra,Delhi,-,-
+NDL-DRL,NDL,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Ravindra Kumar,Aditya khurana,Anita Bisht,Rabikant Mishra,Delhi,-,-
+NDL-GDV,NDL,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Ravindra Kumar,Aditya khurana,Anita Bisht,Rabikant Mishra,Delhi,-,-
+NDL-GMK,NDL,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Ravindra Kumar,Aditya khurana,Anita Bisht,Rabikant Mishra,Delhi,-,-
+NDL-KLB,NDL,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Ravindra Kumar,Aditya khurana,Anita Bisht,Rabikant Mishra,Delhi,-,-
+NDL-KNJ,NDL,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Ravindra Kumar,Aditya khurana,Anita Bisht,Rabikant Mishra,Delhi,-,-
+NDL-KSP,NDL,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Ravindra Kumar,Aditya khurana,Anita Bisht,Rabikant Mishra,Delhi,-,-
+NDL-KWL,NDL,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Ravindra Kumar,Aditya khurana,Anita Bisht,Rabikant Mishra,Delhi,-,-
+NDL-MDT,NDL,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Ravindra Kumar,Aditya khurana,Anita Bisht,Rabikant Mishra,Delhi,-,-
+NDL-MRB,NDL,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Ravindra Kumar,Aditya khurana,Anita Bisht,Rabikant Mishra,Delhi,-,-
+NDL-NGA,NDL,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Ravindra Kumar,Aditya khurana,Anita Bisht,Rabikant Mishra,Delhi,-,-
+NDL-NRL,NDL,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Ravindra Kumar,Aditya khurana,Anita Bisht,Rabikant Mishra,Delhi,-,-
+NDL-PGJ,NDL,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Ravindra Kumar,Aditya khurana,Anita Bisht,Rabikant Mishra,Delhi,-,-
+NDL-PHP,NDL,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Ravindra Kumar,Aditya khurana,Anita Bisht,Rabikant Mishra,Delhi,-,-
+NDL-PTP,NDL,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Ravindra Kumar,Aditya khurana,Anita Bisht,Rabikant Mishra,Delhi,-,-
+NDL-PVG,NDL,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Ravindra Kumar,Aditya khurana,Anita Bisht,Rabikant Mishra,Delhi,-,-
+NDL-RJN,NDL,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Ravindra Kumar,Aditya khurana,Anita Bisht,Rabikant Mishra,Delhi,-,-
+NDL-RJP,NDL,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Ravindra Kumar,Aditya khurana,Anita Bisht,Rabikant Mishra,Delhi,-,-
+NDL-RKV,NDL,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Ravindra Kumar,Aditya khurana,Anita Bisht,Rabikant Mishra,Delhi,-,-
+NDL-RNB,NDL,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Ravindra Kumar,Aditya khurana,Anita Bisht,Rabikant Mishra,Delhi,-,-
+NDL-SBD,NDL,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Ravindra Kumar,Aditya khurana,Anita Bisht,Rabikant Mishra,Delhi,-,-
+NDL-SIV,NDL,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Ravindra Kumar,Aditya khurana,Anita Bisht,Rabikant Mishra,Delhi,-,-
+NGO-MAP,GOI,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Dwarkanath Vasant Manjarekar,Goa,-,-
+NGO-MER,GOI,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Dwarkanath Vasant Manjarekar,Goa,-,-
+NGP,NGP,ML-DC,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Gitika Upadhyay,Pranay Rajas,Mayur Joshi,Deepak Wankhede,Nagpur,-,-
+NGP-CVL,NGP,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Gitika Upadhyay,Pranay Rajas,Mayur Joshi,Deepak Wankhede,Nagpur,-,-
+NGP-DPT,NGP,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Gitika Upadhyay,Pranay Rajas,Mayur Joshi,Deepak Wankhede,Nagpur,-,-
+NGP-HIN,NGP,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Gitika Upadhyay,Pranay Rajas,Mayur Joshi,Deepak Wankhede,Nagpur,-,-
+NGP-LAX,NGP,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Gitika Upadhyay,Pranay Rajas,Mayur Joshi,Deepak Wankhede,Nagpur,-,-
+NGP-MHN,NGP,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Gitika Upadhyay,Pranay Rajas,Mayur Joshi,Deepak Wankhede,Nagpur,-,-
+NGP-NAN,NGP,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Gitika Upadhyay,Pranay Rajas,Mayur Joshi,Deepak Wankhede,Nagpur,-,-
+NGP-UDN,NGP,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Gitika Upadhyay,Pranay Rajas,Mayur Joshi,Deepak Wankhede,Nagpur,-,-
+NGP-WNR,NGP,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Gitika Upadhyay,Pranay Rajas,Mayur Joshi,Deepak Wankhede,Nagpur,-,-
+NLR-BBN,NLR-BBN,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Abdul Lathif,Abdul Lathif,Vijay,Madala Ajay Babu,Nellore,Clawback,Clawback 1
+NLR-BGR,NLR-BGR,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Abdul Lathif,Abdul Lathif,Vijay,Madala Ajay Babu,Nellore,Clawback,-
+NRL,NRL,ML-DC,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Bhanudas Gharat,Siddharth Rajput,Mayur Joshi,Kalpesh Gurav,Mumbai,-,-
+NRL-CBD,NRL,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Bhanudas Gharat,Siddharth Rajput,Mayur Joshi,Kalpesh Gurav,Mumbai,-,-
+NRL-KKR,NRL,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Bhanudas Gharat,Siddharth Rajput,Mayur Joshi,Kalpesh Gurav,Mumbai,-,-
+NRL-PVL,NRL,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Bhanudas Gharat,Siddharth Rajput,Mayur Joshi,Kalpesh Gurav,Mumbai,-,-
+NRL-SAN,NRL,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Bhanudas Gharat,Siddharth Rajput,Mayur Joshi,Kalpesh Gurav,Mumbai,-,-
+NRL-SWD,NRL,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Bhanudas Gharat,Siddharth Rajput,Mayur Joshi,Kalpesh Gurav,Mumbai,-,-
+NRL-ULW,NRL,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Bhanudas Gharat,Siddharth Rajput,Mayur Joshi,Kalpesh Gurav,Mumbai,-,-
+NRL-VSI,NRL,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Bhanudas Gharat,Siddharth Rajput,Mayur Joshi,Kalpesh Gurav,Mumbai,-,-
+NVP,NVP,ML-DC,West,North,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Dilip Yadav,Anant Brahmbhatt,Mayur Joshi,Mohammed Sakil Shaikh,Ahmedabad,-,-
+PAL-KBM,POR,Dexter,South,South,Venkatraj Shanmugam,Gowri Shankar,Prem Kumar,Shirish Ramesh Janai,Abdul Kuthush,Vishista MV,Vijay,Kather Basha H,Chennai,-,-
+PAL-NVR,POR,Dexter,South,South,Venkatraj Shanmugam,Gowri Shankar,Prem Kumar,Shirish Ramesh Janai,Abdul Kuthush,Vishista MV,Vijay,Kather Basha H,Chennai,-,-
+PAL-PKM,POR,Dexter,South,South,Venkatraj Shanmugam,Gowri Shankar,Prem Kumar,Shirish Ramesh Janai,Abdul Kuthush,Vishista MV,Vijay,Kather Basha H,Chennai,-,-
+PAL-SNG,POR,Dexter,South,South,Venkatraj Shanmugam,Gowri Shankar,Prem Kumar,Shirish Ramesh Janai,Abdul Kuthush,Vishista MV,Vijay,Kather Basha H,Chennai,-,-
+PAL-TPM,POR,Dexter,South,South,Venkatraj Shanmugam,Gowri Shankar,Prem Kumar,Shirish Ramesh Janai,Abdul Kuthush,Vishista MV,Vijay,Kather Basha H,Chennai,-,-
+PAT,PAT,ML-DC,East,Central,Niranjan Kumar,Sumit Kumar,Girish Chand,Wamiq Wadood,Farhan Khan,Saket Kumar,Mousumi,Krishna Kumar Mishra,Patna,-,-
+PAT-DEE,PAT,Dexter,East,Central,Niranjan Kumar,Sumit Kumar,Girish Chand,Wamiq Wadood,Farhan Khan,Saket Kumar,Mousumi,Krishna Kumar Mishra,Patna,-,-
+PAT-DNR,PAT,Dexter,East,Central,Niranjan Kumar,Sumit Kumar,Girish Chand,Wamiq Wadood,Farhan Khan,Saket Kumar,Mousumi,Krishna Kumar Mishra,Patna,Clawback,-
+PAT-KBG,PAT,Dexter,East,Central,Niranjan Kumar,Sumit Kumar,Girish Chand,Wamiq Wadood,Farhan Khan,Saket Kumar,Mousumi,Krishna Kumar Mishra,Patna,-,-
+PAT-MIT,PAT,Dexter,East,Central,Niranjan Kumar,Sumit Kumar,Girish Chand,Wamiq Wadood,Farhan Khan,Saket Kumar,Mousumi,Krishna Kumar Mishra,Patna,-,-
+PAT-PHS,PAT,Dexter,East,Central,Niranjan Kumar,Sumit Kumar,Girish Chand,Wamiq Wadood,Farhan Khan,Saket Kumar,Mousumi,Krishna Kumar Mishra,Patna,Clawback,-
+PAT-PIR,PAT,Dexter,East,Central,Niranjan Kumar,Sumit Kumar,Girish Chand,Wamiq Wadood,Farhan Khan,Saket Kumar,Mousumi,Krishna Kumar Mishra,Patna,-,-
+PCM,PCM,ML-DC,West,Central,Mayur Joshi,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Akash Komatwar,Pune,-,-
+PCM-AJR,PCM,Dexter,West,Central,Mayur Joshi,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Akash Komatwar,Pune,-,-
+PCM-ALN,PCM,Dexter,West,Central,Mayur Joshi,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Akash Komatwar,Pune,-,-
+PCM-BHU,PCM,Dexter,West,Central,Mayur Joshi,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Akash Komatwar,Pune,-,-
+PCM-BLU,PCM,Dexter,West,Central,Mayur Joshi,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Akash Komatwar,Pune,-,-
+PCM-BOS,PCM,Dexter,West,Central,Mayur Joshi,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Akash Komatwar,Pune,-,-
+PCM-CKL,PCM,Dexter,West,Central,Mayur Joshi,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Akash Komatwar,Pune,-,-
+PCM-MPS,PCM,Dexter,West,Central,Mayur Joshi,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Akash Komatwar,Pune,-,-
+PCM-MRG,PCM,Dexter,West,Central,Mayur Joshi,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Akash Komatwar,Pune,-,-
+PCM-PIM,PCM,Dexter,West,Central,Mayur Joshi,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Akash Komatwar,Pune,-,-
+PCM-SAN,PCM,Dexter,West,Central,Mayur Joshi,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Akash Komatwar,Pune,-,-
+PCM-THR,PCM,Dexter,West,Central,Mayur Joshi,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Akash Komatwar,Pune,-,-
+PCM-TLW,PCM,Dexter,West,Central,Mayur Joshi,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Akash Komatwar,Pune,-,-
+PCM-VNR,PCM,Dexter,West,Central,Mayur Joshi,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Akash Komatwar,Pune,-,-
+PCM-WHL,PCM,Dexter,West,Central,Mayur Joshi,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Akash Komatwar,Pune,-,-
+PNV-KGR,NRL,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Bhanudas Gharat,Siddharth Rajput,Mayur Joshi,Kalpesh Gurav,Mumbai,-,-
+PNV-KMT,NRL,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Bhanudas Gharat,Siddharth Rajput,Mayur Joshi,Kalpesh Gurav,Mumbai,-,-
+POR,POR,ML-DC,South,South,Venkatraj Shanmugam,Gowri Shankar,Prem Kumar,Shirish Ramesh Janai,Abdul Kuthush,Vishista MV,Vijay,Kather Basha H,Chennai,-,-
+POR-CRM,POR,Dexter,South,South,Venkatraj Shanmugam,Gowri Shankar,Prem Kumar,Shirish Ramesh Janai,Abdul Kuthush,Vishista MV,Vijay,Kather Basha H,Chennai,-,-
+POR-GDY,POR,Dexter,South,South,Venkatraj Shanmugam,Gowri Shankar,Prem Kumar,Shirish Ramesh Janai,Abdul Kuthush,Vishista MV,Vijay,Kather Basha H,Chennai,-,-
+POR-KDI,POR,Dexter,South,South,Venkatraj Shanmugam,Gowri Shankar,Prem Kumar,Shirish Ramesh Janai,Abdul Kuthush,Vishista MV,Vijay,Kather Basha H,Chennai,-,-
+POR-KKL,POR,Dexter,South,South,Venkatraj Shanmugam,Gowri Shankar,Prem Kumar,Shirish Ramesh Janai,Abdul Kuthush,Vishista MV,Vijay,Kather Basha H,Chennai,-,-
+POR-MDV,POR,Dexter,South,South,Venkatraj Shanmugam,Gowri Shankar,Prem Kumar,Shirish Ramesh Janai,Abdul Kuthush,Vishista MV,Vijay,Kather Basha H,Chennai,-,-
+POR-SLR,POR,Dexter,South,South,Venkatraj Shanmugam,Gowri Shankar,Prem Kumar,Shirish Ramesh Janai,Abdul Kuthush,Vishista MV,Vijay,Kather Basha H,Chennai,-,-
+POR-SRM,POR,Dexter,South,South,Venkatraj Shanmugam,Gowri Shankar,Prem Kumar,Shirish Ramesh Janai,Abdul Kuthush,Vishista MV,Vijay,Kather Basha H,Chennai,-,-
+PPT,PPT,Dexter,North,North,Satinder Singh,Jai Singh Dahiya,Pradeep Kothari,Jitender Mohanlal,Prashant Tiwari,Mohit Yadav,Anita Bisht,Vishwas Kumar,Panipat,Clawback,Clawback 1
+PRK-CHK,CCU,Dexter,East,Central,Soumen Biswas,Subir Poddar,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Partha Ghosh,Kolkata,-,-
+PRK-MTP,CCU,Dexter,East,Central,Soumen Biswas,Subir Poddar,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Partha Ghosh,Kolkata,-,-
+PTN-ANS,PAT,Dexter,East,Central,Niranjan Kumar,Sumit Kumar,Girish Chand,Wamiq Wadood,Farhan Khan,Saket Kumar,Mousumi,Krishna Kumar Mishra,Patna,-,-
+PTN-BUC,PAT,Dexter,East,Central,Niranjan Kumar,Sumit Kumar,Girish Chand,Wamiq Wadood,Farhan Khan,Saket Kumar,Mousumi,Krishna Kumar Mishra,Patna,-,-
+PTN-KTN,PAT,Dexter,East,Central,Niranjan Kumar,Sumit Kumar,Girish Chand,Wamiq Wadood,Farhan Khan,Saket Kumar,Mousumi,Krishna Kumar Mishra,Patna,-,-
+PTN-PPR,PAT,Dexter,East,Central,Niranjan Kumar,Sumit Kumar,Girish Chand,Wamiq Wadood,Farhan Khan,Saket Kumar,Mousumi,Krishna Kumar Mishra,Patna,-,-
+PTN-PTE,PAT,Dexter,East,Central,Niranjan Kumar,Sumit Kumar,Girish Chand,Wamiq Wadood,Farhan Khan,Saket Kumar,Mousumi,Krishna Kumar Mishra,Patna,-,-
+RAI,RAI,ML-DC,East,Central,P. Ramesh,Mohit Kumar,Ashish Ranjan,Wamiq Wadood,Dilip Yadav,Anant Brahmbhatt,Mousumi,Puja Sanjibani,Raipur,-,-
+RAI-MNA,RAI,Dexter,East,Central,P. Ramesh,Mohit Kumar,Ashish Ranjan,Wamiq Wadood,Dilip Yadav,Anant Brahmbhatt,Mousumi,Puja Sanjibani,Raipur,-,-
+RAI-PDR,RAI,Dexter,East,Central,P. Ramesh,Mohit Kumar,Ashish Ranjan,Wamiq Wadood,Dilip Yadav,Anant Brahmbhatt,Mousumi,Puja Sanjibani,Raipur,-,-
+RAI-STN,RAI,Dexter,East,Central,P. Ramesh,Mohit Kumar,Ashish Ranjan,Wamiq Wadood,Dilip Yadav,Anant Brahmbhatt,Mousumi,Puja Sanjibani,Raipur,-,-
+RAI-TTB,RAI,Dexter,East,Central,P. Ramesh,Mohit Kumar,Ashish Ranjan,Wamiq Wadood,Dilip Yadav,Anant Brahmbhatt,Mousumi,Puja Sanjibani,Raipur,-,-
+RNB-DPL,NDL,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Ravindra Kumar,Aditya khurana,Anita Bisht,Rabikant Mishra,Delhi,-,-
+RNB-PVR,NDL,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Ravindra Kumar,Aditya khurana,Anita Bisht,Rabikant Mishra,Delhi,-,-
+RNC,RNC,ML-DC,East,Central,Nilesh Kumar Singh,Arun Tiwari,Girish Chand,Wamiq Wadood,Irshad Razi,Saket Kumar,Mousumi,Mijanur Ahammed,Ranchi,-,-
+RNC-ASH,RNC,Dexter,East,Central,Nilesh Kumar Singh,Arun Tiwari,Girish Chand,Wamiq Wadood,Irshad Razi,Saket Kumar,Mousumi,Mijanur Ahammed,Ranchi,-,-
+RNC-BAR,RNC,Dexter,East,Central,Nilesh Kumar Singh,Arun Tiwari,Girish Chand,Wamiq Wadood,Irshad Razi,Saket Kumar,Mousumi,Mijanur Ahammed,Ranchi,-,-
+RNC-HIN,RNC,Dexter,East,Central,Nilesh Kumar Singh,Arun Tiwari,Girish Chand,Wamiq Wadood,Irshad Razi,Saket Kumar,Mousumi,Mijanur Ahammed,Ranchi,-,-
+RNC-IND,RNC,Dexter,East,Central,Nilesh Kumar Singh,Arun Tiwari,Girish Chand,Wamiq Wadood,Irshad Razi,Saket Kumar,Mousumi,Mijanur Ahammed,Ranchi,-,-
+RNC-LPR,RNC,Dexter,East,Central,Nilesh Kumar Singh,Arun Tiwari,Girish Chand,Wamiq Wadood,Irshad Razi,Saket Kumar,Mousumi,Mijanur Ahammed,Ranchi,-,-
+RNC-NAM,RNC,Dexter,East,Central,Nilesh Kumar Singh,Arun Tiwari,Girish Chand,Wamiq Wadood,Irshad Razi,Saket Kumar,Mousumi,Mijanur Ahammed,Ranchi,-,-
+ROH,ROH,Dexter,North,North,Sunil Kumar,Jai Singh Dahiya,Pradeep Kothari,Jitender Mohanlal,Prashant Tiwari,Mohit Yadav,Anita Bisht,Anand Babal,Rohtak,Clawback,Clawback 1
+RYR,RYR,ML-DC,West,Central,Rohit Pujary,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Vaibhav Dhanawade,Siddharth Rajput,Mayur Joshi,Shoaib Punjabi,Mumbai,-,-
+RYR-BYL,RYR,Dexter,West,Central,Rohit Pujary,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Vaibhav Dhanawade,Siddharth Rajput,Mayur Joshi,Shoaib Punjabi,Mumbai,-,-
+RYR-DDW,RYR,Dexter,West,Central,Rohit Pujary,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Vaibhav Dhanawade,Siddharth Rajput,Mayur Joshi,Shoaib Punjabi,Mumbai,-,-
+RYR-MHM,RYR,Dexter,West,Central,Rohit Pujary,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Vaibhav Dhanawade,Siddharth Rajput,Mayur Joshi,Shoaib Punjabi,Mumbai,-,-
+RYR-PAD,RYR,Dexter,West,Central,Rohit Pujary,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Vaibhav Dhanawade,Siddharth Rajput,Mayur Joshi,Shoaib Punjabi,Mumbai,-,-
+RYR-PRL,RYR,Dexter,West,Central,Rohit Pujary,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Vaibhav Dhanawade,Siddharth Rajput,Mayur Joshi,Shoaib Punjabi,Mumbai,-,-
+RYR-WRL,RYR,Dexter,West,Central,Rohit Pujary,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Vaibhav Dhanawade,Siddharth Rajput,Mayur Joshi,Shoaib Punjabi,Mumbai,-,-
+SDL,SDL,ML-DC,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Divya,Aditya khurana,Anita Bisht,Saraswati Grover,Delhi,-,-
+SDL-AJN,SDL,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Divya,Aditya khurana,Anita Bisht,Saraswati Grover,Delhi,-,-
+SDL-BEG,SDL,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Divya,Aditya khurana,Anita Bisht,Saraswati Grover,Delhi,-,-
+SDL-BER,SDL,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Divya,Aditya khurana,Anita Bisht,Saraswati Grover,Delhi,-,-
+SDL-CHP,MHP,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Vikrant Pratap,Aditya khurana,Anita Bisht,Dharmender,Delhi,-,-
+SDL-CRP,SDL,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Divya,Aditya khurana,Anita Bisht,Saraswati Grover,Delhi,-,-
+SDL-EOK,SDL,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Divya,Aditya khurana,Anita Bisht,Saraswati Grover,Delhi,-,-
+SDL-GMP,SDL,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Divya,Aditya khurana,Anita Bisht,Saraswati Grover,Delhi,-,-
+SDL-GRH,SDL,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Divya,Aditya khurana,Anita Bisht,Saraswati Grover,Delhi,-,-
+SDL-KAL,SDL,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Divya,Aditya khurana,Anita Bisht,Saraswati Grover,Delhi,-,-
+SDL-KOT,SDL,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Divya,Aditya khurana,Anita Bisht,Saraswati Grover,Delhi,-,-
+SDL-LJP,SDL,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Divya,Aditya khurana,Anita Bisht,Saraswati Grover,Delhi,-,-
+SDL-LSR,MHP,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Vikrant Pratap,Aditya khurana,Anita Bisht,Dharmender,Delhi,-,-
+SDL-MBH,MHP,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Vikrant Pratap,Aditya khurana,Anita Bisht,Dharmender,Delhi,-,-
+SDL-MLN,SDL,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Divya,Aditya khurana,Anita Bisht,Saraswati Grover,Delhi,-,-
+SDL-NOR,SDL,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Divya,Aditya khurana,Anita Bisht,Saraswati Grover,Delhi,-,-
+SDL-PPV,SDL,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Divya,Aditya khurana,Anita Bisht,Saraswati Grover,Delhi,-,-
+SDL-SGM,SDL,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Divya,Aditya khurana,Anita Bisht,Saraswati Grover,Delhi,-,-
+SDL-VKJ,MHP,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Vikrant Pratap,Aditya khurana,Anita Bisht,Dharmender,Delhi,-,-
+SDL-VSV,MHP,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Vikrant Pratap,Aditya khurana,Anita Bisht,Dharmender,Delhi,-,-
+SDL-YSF,SDL,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Divya,Aditya khurana,Anita Bisht,Saraswati Grover,Delhi,-,-
+SEC,SEC,ML-DC,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Sadu Sai Aneesh Babu,Abdul Lathif,Vijay,Kurmi Sonia kumari,Hyderabad,-,-
+SEC-BDP,SEC,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Sadu Sai Aneesh Babu,Abdul Lathif,Vijay,Kurmi Sonia kumari,Hyderabad,-,-
+SEC-BGP,SEC,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Sadu Sai Aneesh Babu,Abdul Lathif,Vijay,Kurmi Sonia kumari,Hyderabad,-,-
+SEC-BWP,SEC,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Sadu Sai Aneesh Babu,Abdul Lathif,Vijay,Kurmi Sonia kumari,Hyderabad,-,-
+SEC-DMG,SEC,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Sadu Sai Aneesh Babu,Abdul Lathif,Vijay,Kurmi Sonia kumari,Hyderabad,-,-
+SEC-HBG,SEC,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Sadu Sai Aneesh Babu,Abdul Lathif,Vijay,Kurmi Sonia kumari,Hyderabad,-,-
+SEC-KDG,SEC,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Sadu Sai Aneesh Babu,Abdul Lathif,Vijay,Kurmi Sonia kumari,Hyderabad,-,-
+SEC-PGN,SEC,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Sadu Sai Aneesh Babu,Abdul Lathif,Vijay,Kurmi Sonia kumari,Hyderabad,-,-
+SEC-PRN,SEC,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Sadu Sai Aneesh Babu,Abdul Lathif,Vijay,Kurmi Sonia kumari,Hyderabad,-,-
+SEC-SNJ,SEC,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Sadu Sai Aneesh Babu,Abdul Lathif,Vijay,Kurmi Sonia kumari,Hyderabad,-,-
+SEC-WSG,SEC,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Sadu Sai Aneesh Babu,Abdul Lathif,Vijay,Kurmi Sonia kumari,Hyderabad,-,-
+SHL,SHL,ML-DC,East,Central,Deigratia Passah,Arnab Roy,Parag Kashyap,Wamiq Wadood,Farhan Khan,Saket Kumar,Mousumi,Shatrudhan Kumar Ray,Shillong,-,-
+SHL-NRH,SHL,Dexter,East,Central,Deigratia Passah,Arnab Roy,Parag Kashyap,Wamiq Wadood,Farhan Khan,Saket Kumar,Mousumi,Shatrudhan Kumar Ray,Shillong,-,-
+SHL-PLZ,SHL,Dexter,East,Central,Deigratia Passah,Arnab Roy,Parag Kashyap,Wamiq Wadood,Farhan Khan,Saket Kumar,Mousumi,Shatrudhan Kumar Ray,Shillong,-,-
+SHL-PTH,SHL,Dexter,East,Central,Deigratia Passah,Arnab Roy,Parag Kashyap,Wamiq Wadood,Farhan Khan,Saket Kumar,Mousumi,Shatrudhan Kumar Ray,Shillong,-,-
+SKV-ANB,SEC,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Sadu Sai Aneesh Babu,Abdul Lathif,Vijay,Kurmi Sonia kumari,Hyderabad,-,-
+SKV-BCN,SEC,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Sadu Sai Aneesh Babu,Abdul Lathif,Vijay,Kurmi Sonia kumari,Hyderabad,-,-
+SKV-JDM,SEC,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Sadu Sai Aneesh Babu,Abdul Lathif,Vijay,Kurmi Sonia kumari,Hyderabad,-,-
+SKV-MJC,SEC,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Sadu Sai Aneesh Babu,Abdul Lathif,Vijay,Kurmi Sonia kumari,Hyderabad,-,-
+SKV-MKG,SEC,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Sadu Sai Aneesh Babu,Abdul Lathif,Vijay,Kurmi Sonia kumari,Hyderabad,-,-
+SKV-MVN,SEC,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Sadu Sai Aneesh Babu,Abdul Lathif,Vijay,Kurmi Sonia kumari,Hyderabad,-,-
+SON,SON,Dexter,North,North,Sunil Kumar,Jai Singh Dahiya,Pradeep Kothari,Jitender Mohanlal,Prashant Tiwari,Mohit Yadav,Anita Bisht,Monika,Sonipat,Clawback,Clawback 1
+SRT,SRT,ML-DC,West,North,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Dilip Yadav,Anant Brahmbhatt,Mayur Joshi,Mohammed Rakib Limdawala,Surat,-,-
+SRT-ADA,SRT,Dexter,West,North,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Dilip Yadav,Anant Brahmbhatt,Mayur Joshi,Mohammed Rakib Limdawala,Surat,-,-
+SRT-CIT,SRT,Dexter,West,North,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Dilip Yadav,Anant Brahmbhatt,Mayur Joshi,Mohammed Rakib Limdawala,Surat,-,-
+SRT-KAT,SRT,Dexter,West,North,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Dilip Yadav,Anant Brahmbhatt,Mayur Joshi,Mohammed Rakib Limdawala,Surat,-,-
+SRT-PAN,SRT,Dexter,West,North,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Dilip Yadav,Anant Brahmbhatt,Mayur Joshi,Mohammed Rakib Limdawala,Surat,-,-
+SRT-PPT,SRT,Dexter,West,North,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Dilip Yadav,Anant Brahmbhatt,Mayur Joshi,Mohammed Rakib Limdawala,Surat,-,-
+SRT-PUN,SRT,Dexter,West,North,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Dilip Yadav,Anant Brahmbhatt,Mayur Joshi,Mohammed Rakib Limdawala,Surat,-,-
+SRT-SAI,SRT,Dexter,West,North,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Dilip Yadav,Anant Brahmbhatt,Mayur Joshi,Mohammed Rakib Limdawala,Surat,-,-
+SRT-VSU,SRT,Dexter,West,North,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Dilip Yadav,Anant Brahmbhatt,Mayur Joshi,Mohammed Rakib Limdawala,Surat,-,-
+TKR-MAN,JAI,Dexter,North,North,Tripurari Shankar,Rajesh Kumar,Pradeep Kothari,Jitender Mohanlal,Anil Rathour,Mohit Yadav,Anita Bisht,Vikas Singh Jodha,Jaipur,-,-
+TLG,TLG,ML-DC,East,Central,Soumen Biswas,Subir Poddar,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Rahul Sil,Kolkata,-,-
+TLG-BDM,TLG,Dexter,East,Central,Soumen Biswas,Subir Poddar,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Rahul Sil,Kolkata,-,-
+TLG-BHP,TLG,Dexter,East,Central,Soumen Biswas,Subir Poddar,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Rahul Sil,Kolkata,-,-
+TLG-JDV,TLG,Dexter,East,Central,Soumen Biswas,Subir Poddar,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Rahul Sil,Kolkata,-,-
+TLG-KDP,TLG,Dexter,East,Central,Soumen Biswas,Subir Poddar,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Rahul Sil,Kolkata,-,-
+TLG-KSB,TLG,Dexter,East,Central,Soumen Biswas,Subir Poddar,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Rahul Sil,Kolkata,-,-
+TLG-LKG,TLG,Dexter,East,Central,Soumen Biswas,Subir Poddar,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Rahul Sil,Kolkata,-,-
+TLG-NAP,TLG,Dexter,East,Central,Soumen Biswas,Subir Poddar,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Rahul Sil,Kolkata,-,-
+TLG-NRP,TLG,Dexter,East,Central,Soumen Biswas,Subir Poddar,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Rahul Sil,Kolkata,-,-
+TLG-PTR,TLG,Dexter,East,Central,Soumen Biswas,Subir Poddar,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Rahul Sil,Kolkata,-,-
+TLG-RAN,TLG,Dexter,East,Central,Soumen Biswas,Subir Poddar,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Rahul Sil,Kolkata,-,-
+TLG-RJP,TLG,Dexter,East,Central,Soumen Biswas,Subir Poddar,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Rahul Sil,Kolkata,-,-
+TLG-STP,TLG,Dexter,East,Central,Soumen Biswas,Subir Poddar,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Rahul Sil,Kolkata,-,-
+TVM,TVM,ML-DC,South,South,Amith Babu S,Sahana Ivaniose,Vineeth V,Shirish Ramesh Janai,Abdul Kuthush,Vishista MV,Vijay,Manoj T S,Trivandrum,-,-
+UDR,UDR,ML-DC,North,North,Tripurari Shankar,Sourabh Bose,Pradeep Kothari,Jitender Mohanlal,Sudhanshu Ranjan,Mohit Yadav,Anita Bisht,Mayank Harkawat,Udaipur,-,-
+UDR-AYD,UDR,Dexter,North,North,Tripurari Shankar,Sourabh Bose,Pradeep Kothari,Jitender Mohanlal,Sudhanshu Ranjan,Mohit Yadav,Anita Bisht,Mayank Harkawat,Udaipur,-,-
+UDR-GHT,UDR,Dexter,North,North,Tripurari Shankar,Sourabh Bose,Pradeep Kothari,Jitender Mohanlal,Sudhanshu Ranjan,Mohit Yadav,Anita Bisht,Mayank Harkawat,Udaipur,-,-
+VGA,VGA,ML-DC,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Meghna,Abdul Lathif,Vijay,Madala Ajay Babu,Vijayawada,-,-
+VGA-PTM,VGA,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Meghna,Abdul Lathif,Vijay,Madala Ajay Babu,Vijayawada,-,-
+VGA-PTM,VGA,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Meghna,Abdul Lathif,Vijay,Madala Ajay Babu,Vijayawada,-,-
+VGA-SNP,VGA,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Meghna,Abdul Lathif,Vijay,Madala Ajay Babu,Vijayawada,-,-
+VGA-SNP,VGA,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Meghna,Abdul Lathif,Vijay,Madala Ajay Babu,Vijayawada,-,-
+VKR,VKR,ML-DC,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Vaibhav Dhanawade,Siddharth Rajput,Mayur Joshi,Dhiresh V Tidke,Mumbai,-,-
+VKR-BDP,VKR,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Vaibhav Dhanawade,Siddharth Rajput,Mayur Joshi,Dhiresh V Tidke,Mumbai,-,-
+VKR-BDW,VKR,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Vaibhav Dhanawade,Siddharth Rajput,Mayur Joshi,Dhiresh V Tidke,Mumbai,-,-
+VKR-BTD,VKR,Dexter,West,West,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Vaibhav Dhanawade,Siddharth Rajput,Mayur Joshi,Dhiresh V Tidke,Mumbai,-,-
+VKR-MHL,VKR,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Vaibhav Dhanawade,Siddharth Rajput,Mayur Joshi,Dhiresh V Tidke,Mumbai,-,-
+VKR-MLD,VKR,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Vaibhav Dhanawade,Siddharth Rajput,Mayur Joshi,Dhiresh V Tidke,Mumbai,-,-
+VKR-VKW,VKR,Dexter,West,Central,Sudhir Patro,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Vaibhav Dhanawade,Siddharth Rajput,Mayur Joshi,Dhiresh V Tidke,Mumbai,-,-
+VNS,VNS,ML-DC,North,North,Vinod Kumar Yadav,Vinod Kumar Yadav,Manoj Harsh,Jitender Mohanlal,Sudhanshu Ranjan,Mohit Yadav,Anita Bisht,Amrit Mishra,Varanasi,-,-
+VNS-KVN,VNS,Dexter,North,North,Vinod Kumar Yadav,Vinod Kumar Yadav,Manoj Harsh,Jitender Mohanlal,Sudhanshu Ranjan,Mohit Yadav,Anita Bisht,Amrit Mishra,Varanasi,-,-
+VNS-ORB,VNS,Dexter,North,North,Vinod Kumar Yadav,Vinod Kumar Yadav,Manoj Harsh,Jitender Mohanlal,Sudhanshu Ranjan,Mohit Yadav,Anita Bisht,Amrit Mishra,Varanasi,-,-
+VNS-PHR,VNS,Dexter,North,North,Vinod Kumar Yadav,Vinod Kumar Yadav,Manoj Harsh,Jitender Mohanlal,Sudhanshu Ranjan,Mohit Yadav,Anita Bisht,Amrit Mishra,Varanasi,-,-
+VNS-RAM,VNS,Dexter,North,North,Vinod Kumar Yadav,Vinod Kumar Yadav,Manoj Harsh,Jitender Mohanlal,Sudhanshu Ranjan,Mohit Yadav,Anita Bisht,Amrit Mishra,Varanasi,-,-
+VNS-RVP,VNS,Dexter,North,North,Vinod Kumar Yadav,Vinod Kumar Yadav,Manoj Harsh,Jitender Mohanlal,Sudhanshu Ranjan,Mohit Yadav,Anita Bisht,Amrit Mishra,Varanasi,-,-
+VNS-SIP,VNS,Dexter,North,North,Vinod Kumar Yadav,Vinod Kumar Yadav,Manoj Harsh,Jitender Mohanlal,Sudhanshu Ranjan,Mohit Yadav,Anita Bisht,Amrit Mishra,Varanasi,-,-
+VZG,VZG,ML-DC,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Sadu Sai Aneesh Babu,Abdul Lathif,Vijay,Safiya,Vizag,-,-
+VZG-AKP,VZG,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Sadu Sai Aneesh Babu,Abdul Lathif,Vijay,Safiya,Vizag,-,-
+VZG-ALP,VZG,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Sadu Sai Aneesh Babu,Abdul Lathif,Vijay,Safiya,Vizag,-,-
+VZG-GWK,VZG,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Sadu Sai Aneesh Babu,Abdul Lathif,Vijay,Safiya,Vizag,Clawback,-
+VZG-KMP,VZG,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Sadu Sai Aneesh Babu,Abdul Lathif,Vijay,Safiya,Vizag,-,-
+VZG-MVL,VZG,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Sadu Sai Aneesh Babu,Abdul Lathif,Vijay,Safiya,Vizag,-,-
+VZG-PDT,VZG,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Sadu Sai Aneesh Babu,Abdul Lathif,Vijay,Safiya,Vizag,-,-
+VZG-VLN,VZG,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Sadu Sai Aneesh Babu,Abdul Lathif,Vijay,Safiya,Vizag,-,-
+WDL,WDL,ML-DC,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Akshay Ramesh K,Aditya khurana,Anita Bisht,Pawan Kumar,Delhi,-,-
+WDL-AFR,WDL,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Akshay Ramesh K,Aditya khurana,Anita Bisht,Pawan Kumar,Delhi,-,-
+WDL-AMR,WDL,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Akshay Ramesh K,Aditya khurana,Anita Bisht,Pawan Kumar,Delhi,-,-
+WDL-BDP,WDL,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Akshay Ramesh K,Aditya khurana,Anita Bisht,Pawan Kumar,Delhi,-,-
+WDL-BGH,WDL,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Akshay Ramesh K,Aditya khurana,Anita Bisht,Pawan Kumar,Delhi,-,-
+WDL-DWK,WDL,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Akshay Ramesh K,Aditya khurana,Anita Bisht,Pawan Kumar,Delhi,-,-
+WDL-DWM,WDL,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Akshay Ramesh K,Aditya khurana,Anita Bisht,Pawan Kumar,Delhi,-,-
+WDL-JNK,WDL,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Akshay Ramesh K,Aditya khurana,Anita Bisht,Pawan Kumar,Delhi,-,-
+WDL-MDV,WDL,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Akshay Ramesh K,Aditya khurana,Anita Bisht,Pawan Kumar,Delhi,-,-
+WDL-MEV,WDL,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Akshay Ramesh K,Aditya khurana,Anita Bisht,Pawan Kumar,Delhi,-,-
+WDL-MSR,WDL,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Akshay Ramesh K,Aditya khurana,Anita Bisht,Pawan Kumar,Delhi,-,-
+WDL-NGL,WDL,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Akshay Ramesh K,Aditya khurana,Anita Bisht,Pawan Kumar,Delhi,-,-
+WDL-NJF,WDL,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Akshay Ramesh K,Aditya khurana,Anita Bisht,Pawan Kumar,Delhi,-,-
+WDL-NSA,WDL,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Akshay Ramesh K,Aditya khurana,Anita Bisht,Pawan Kumar,Delhi,-,-
+WDL-OMR,WDL,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Akshay Ramesh K,Aditya khurana,Anita Bisht,Pawan Kumar,Delhi,-,-
+WDL-OMR,WDL,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Akshay Ramesh K,Aditya khurana,Anita Bisht,Pawan Kumar,Delhi,-,-
+WDL-OPR,WDL,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Akshay Ramesh K,Aditya khurana,Anita Bisht,Pawan Kumar,Delhi,-,-
+WDL-PCH,WDL,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Akshay Ramesh K,Aditya khurana,Anita Bisht,Pawan Kumar,Delhi,-,-
+WDL-PLM,WDL,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Akshay Ramesh K,Aditya khurana,Anita Bisht,Pawan Kumar,Delhi,-,-
+WDL-PSC,WDL,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Akshay Ramesh K,Aditya khurana,Anita Bisht,Pawan Kumar,Delhi,-,-
+WDL-PSV,MPR,Dexter,North,North,Mukesh Chaudhary,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Vikrant Pratap,Aditya khurana,Anita Bisht,Susmita Chavan,Delhi,-,-
+WDL-QTB,WDL,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Akshay Ramesh K,Aditya khurana,Anita Bisht,Pawan Kumar,Delhi,-,-
+WDL-SGP,WDL,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Akshay Ramesh K,Aditya khurana,Anita Bisht,Pawan Kumar,Delhi,-,-
+WDL-UTN,WDL,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Akshay Ramesh K,Aditya khurana,Anita Bisht,Pawan Kumar,Delhi,-,-
+WDL-VKP,WDL,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Akshay Ramesh K,Aditya khurana,Anita Bisht,Pawan Kumar,Delhi,-,-
+WDL-VSN,WDL,Dexter,North,North,Deepak Singh,Amit Kumar Sharma,Amit Kumar Pathak,Jitender Mohanlal,Akshay Ramesh K,Aditya khurana,Anita Bisht,Pawan Kumar,Delhi,-,-
+WHF,WHF,ML-DC,South,South,Palaniappan V,Karthikeyan P,Martin A,Shirish Ramesh Janai,Vinay K,Vishista MV,Vijay,Hemanth J,Bangalore,-,-
+WHF-CSR,WHF,Dexter,South,South,Palaniappan V,Karthikeyan P,Martin A,Shirish Ramesh Janai,Vinay K,Vishista MV,Vijay,Hemanth J,Bangalore,-,-
+WHF-HDR,WHF,Dexter,South,South,Palaniappan V,Karthikeyan P,Martin A,Shirish Ramesh Janai,Vinay K,Vishista MV,Vijay,Hemanth J,Bangalore,-,-
+WHF-KDG,WHF,Dexter,South,South,Palaniappan V,Karthikeyan P,Martin A,Shirish Ramesh Janai,Vinay K,Vishista MV,Vijay,Hemanth J,Bangalore,-,-
+WHF-MDN,WHF,Dexter,South,South,Palaniappan V,Karthikeyan P,Martin A,Shirish Ramesh Janai,Vinay K,Vishista MV,Vijay,Hemanth J,Bangalore,-,-
+WHF-RGH,WHF,Dexter,South,South,Palaniappan V,Karthikeyan P,Martin A,Shirish Ramesh Janai,Vinay K,Vishista MV,Vijay,Hemanth J,Bangalore,-,-
+WHF-WMR,WHF,Dexter,South,South,Palaniappan V,Karthikeyan P,Martin A,Shirish Ramesh Janai,Vinay K,Vishista MV,Vijay,Hemanth J,Bangalore,-,-
+WRJ,WRJ,ML-DC,West,Central,Mayur Joshi,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Shraddha Dhatrak,Pune,-,-
+WRJ-ABK,WRJ,Dexter,West,Central,Mayur Joshi,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Shraddha Dhatrak,Pune,-,-
+WRJ-BIB,WRJ,Dexter,West,Central,Mayur Joshi,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Shraddha Dhatrak,Pune,-,-
+WRJ-DHN,WRJ,Dexter,West,Central,Mayur Joshi,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Shraddha Dhatrak,Pune,-,-
+WRJ-KTD,WRJ,Dexter,West,Central,Mayur Joshi,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Shraddha Dhatrak,Pune,-,-
+WRJ-KVR,WRJ,Dexter,West,Central,Mayur Joshi,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Shraddha Dhatrak,Pune,-,-
+WRJ-SGD,WRJ,Dexter,West,Central,Mayur Joshi,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Shraddha Dhatrak,Pune,-,-
+YES,YES,ML-DC,South,South,Palaniappan V,Bharath A,Martin A,Shirish Ramesh Janai,Akash M,Vishista MV,Vijay,Manjunath KG / Naveen N,Bangalore,-,-
+YES-BSN,YES,Dexter,South,South,Palaniappan V,Bharath A,Martin A,Shirish Ramesh Janai,Akash M,Vishista MV,Vijay,Manjunath KG / Naveen N,Bangalore,-,-
+YES-HGT,YES,Dexter,South,South,Palaniappan V,Bharath A,Martin A,Shirish Ramesh Janai,Akash M,Vishista MV,Vijay,Manjunath KG / Naveen N,Bangalore,-,-
+YES-MSW,YES,Dexter,South,South,Palaniappan V,Bharath A,Martin A,Shirish Ramesh Janai,Akash M,Vishista MV,Vijay,Manjunath KG / Naveen N,Bangalore,-,-
+YES-MTK,YES,Dexter,South,South,Palaniappan V,Bharath A,Martin A,Shirish Ramesh Janai,Akash M,Vishista MV,Vijay,Manjunath KG / Naveen N,Bangalore,-,-
+YES-NLT,YES,Dexter,South,South,Palaniappan V,Bharath A,Martin A,Shirish Ramesh Janai,Akash M,Vishista MV,Vijay,Manjunath KG / Naveen N,Bangalore,-,-
+YES-RMV,HEB,Dexter,South,South,Palaniappan V,K K Vishal,Martin A,Shirish Ramesh Janai,Vinay K,Vishista MV,Vijay,Shivaraj K,Bangalore,-,-
+YES-SDK,YES,Dexter,South,South,Palaniappan V,Bharath A,Martin A,Shirish Ramesh Janai,Akash M,Vishista MV,Vijay,Manjunath KG / Naveen N,Bangalore,-,-
+YES-STP,YES,Dexter,South,South,Palaniappan V,Bharath A,Martin A,Shirish Ramesh Janai,Akash M,Vishista MV,Vijay,Manjunath KG / Naveen N,Bangalore,-,-
+YSG,YSG,ML-DC,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Meghna,Abdul Lathif,Vijay,Matta Prema Kumar / B Praveen kumar,Hyderabad,-,-
+YSG-BGJ,YSG,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Meghna,Abdul Lathif,Vijay,Matta Prema Kumar / B Praveen kumar,Hyderabad,-,-
+YSG-BJH,YSG,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Meghna,Abdul Lathif,Vijay,Matta Prema Kumar / B Praveen kumar,Hyderabad,-,-
+YSG-BNG,YSG,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Meghna,Abdul Lathif,Vijay,Matta Prema Kumar / B Praveen kumar,Hyderabad,-,-
+YSG-KNG,YSG,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Meghna,Abdul Lathif,Vijay,Matta Prema Kumar / B Praveen kumar,Hyderabad,-,-
+YSG-LBN,YSG,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Meghna,Abdul Lathif,Vijay,Matta Prema Kumar / B Praveen kumar,Hyderabad,-,-
+YSG-LGH,YSG,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Meghna,Abdul Lathif,Vijay,Matta Prema Kumar / B Praveen kumar,Hyderabad,-,-
+YSG-MPM,YSG,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Meghna,Abdul Lathif,Vijay,Matta Prema Kumar / B Praveen kumar,Hyderabad,-,-
+YSG-RHB,YSG,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Meghna,Abdul Lathif,Vijay,Matta Prema Kumar / B Praveen kumar,Hyderabad,-,-
+YSG-SCB,YSG,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Meghna,Abdul Lathif,Vijay,Matta Prema Kumar / B Praveen kumar,Hyderabad,-,-
+YSG-SCB,YSG,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Meghna,Abdul Lathif,Vijay,Matta Prema Kumar / B Praveen kumar,Hyderabad,-,-
+YSG-SRN,YSG,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Meghna,Abdul Lathif,Vijay,Matta Prema Kumar / B Praveen kumar,Hyderabad,-,-
+YSG-TCK,YSG,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Meghna,Abdul Lathif,Vijay,Matta Prema Kumar / B Praveen kumar,Hyderabad,-,-
+YSG-TKR,YSG,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Meghna,Abdul Lathif,Vijay,Matta Prema Kumar / B Praveen kumar,Hyderabad,-,-
+MBY,MBY,ML-DC,West,Central,Rohit Pujary,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Nawed Quazi,Siddharth Rajput,Mayur Joshi,Mahadev Jadhav,Mumbai,-,-
+AYP,AYP,ML-DC,North,North,-,-,Manoj Harsh,-,Sudhanshu Ranjan,Mohit Yadav,Anita Bisht,-,Faizabad,Clawback,Clawback 2
+BRC,BRC,ML-DC,West,West,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Dilip Yadav,Anant Brahmbhatt,Mayur Joshi,-,Bharuch,Clawback,Clawback 2
+JNP,JNP,ML-DC,North,North,-,-,Manoj Harsh,-,Sudhanshu Ranjan,Mohit Yadav,Anita Bisht,-,Jaunpur,Clawback,Clawback 2
+MRZ,MRZ,ML-DC,North,North,-,-,Manoj Harsh,-,Sudhanshu Ranjan,Mohit Yadav,Anita Bisht,-,Mirzapur,Clawback,Clawback 2
+NSR,NSR,ML-DC,West,West,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Dilip Yadav,Anant Brahmbhatt,Mayur Joshi,-,Navsari,Clawback,Clawback 2
+VLS,VLS,ML-DC,West,West,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Dilip Yadav,Anant Brahmbhatt,Mayur Joshi,-,Valsad,Clawback,Clawback 2
+ADH,ADH,ML-DC,West,West,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Jitendra Kumar Sharma,Jabalpur,Clawback,Clawback 1
+ALG,ALG,ML-DC,North,North,-,-,Manoj Harsh,-,Sudhanshu Ranjan,Mohit Yadav,Anita Bisht,-,Aligarh,Clawback,Clawback 2
+ALW,ALW,ML-DC,North,North,-,-,Pradeep Kothari,-,Vikrant Singh,Mohit Yadav,Anita Bisht,-,Alwar,Clawback,Clawback 2
+AMB,AMB,ML-DC,North,North,-,-,Loveleen Singh,-,Surya Kant Shakya,Mohit Yadav,Anita Bisht,-,Ambala,Clawback,Clawback 2
+AUR,AUR,ML-DC,West,West,Mayur Joshi,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,-,Pranay Rajas,Mayur Joshi,-,Chhatrapati Sambhajinagar,Clawback,Clawback 2
+BTD,BTD,ML-DC,North,North,-,-,Loveleen Singh,-,Surya Kant Shakya,Mohit Yadav,Anita Bisht,-,Bathinda,Clawback,Clawback 2
+BER,BER,ML-DC,East,East,Ranjita Sahu,Sebasis Rayguru,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Srimanta Kumar Sahu,Behrampur,Clawback,Clawback 2
+DEO,DEO,ML-DC,North,North,-,-,Manoj Harsh,-,Sudhanshu Ranjan,Mohit Yadav,Anita Bisht,-,Deoria,Clawback,Clawback 2
+DHN,DHN,ML-DC,East,East,Nilesh Kumar Singh,Arun Tiwari,Girish Chand,Wamiq Wadood,Farhan Khan,Saket Kumar,Mousumi,-,Dhanbad,Clawback,Clawback 2
+GYA,GYA,ML-DC,East,East,Niranjan Kumar,Sumit Kumar,Girish Chand,Wamiq Wadood,Farhan Khan,Saket Kumar,Mousumi,-,Gaya,Clawback,Clawback 2
+GRC,GRC,ML-DC,West,West,Alok Tripathi,-,Ashvani Bhatt,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Jitendra Kumar Sharma,Jabalpur,Clawback,Clawback 1
+HDN,HDN,ML-DC,North,North,-,-,Loveleen Singh,-,Anil Sharma,Mohit Yadav,Anita Bisht,-,Haldwani,Clawback,Clawback 2
+HZB,HZB,ML-DC,East,East,Nilesh Kumar Singh,Arun Tiwari,Girish Chand,Wamiq Wadood,Farhan Khan,Saket Kumar,Mousumi,-,Hazaribagh,Clawback,Clawback 2
+HIS,HIS,ML-DC,North,North,-,-,Pradeep Kothari,-,Prashant Tiwari,Mohit Yadav,Anita Bisht,-,Hisar,Clawback,Clawback 2
+KRM,KRM,ML-DC,South,South,B Ravi Shankar,Venkatesh Kura,Sampath Kandula,Shirish Ramesh Janai,Sadu Sai Aneesh Babu,Abdul Lathif,Vijay,Kurmi Sonia kumari,Karimnagar,Clawback,Clawback 2
+KHM,KHM,ML-DC,South,South,B Ravi Shankar,Venkatesh Kura,Sampath Kandula,Shirish Ramesh Janai,Sadu Sai Aneesh Babu,Abdul Lathif,Vijay,Kurmi Sonia kumari,Khammam,Clawback,Clawback 2
+MAU,MAU,ML-DC,North,North,-,-,Manoj Harsh,-,Sudhanshu Ranjan,Mohit Yadav,Anita Bisht,-,Mau,Clawback,Clawback 2
+PTL,PTL,ML-DC,North,North,-,-,Loveleen Singh,-,Surya Kant Shakya,Mohit Yadav,Anita Bisht,-,Patiala,Clawback,Clawback 2
+RKR,RKR,ML-DC,North,North,-,-,Loveleen Singh,-,Anil Sharma,Mohit Yadav,Anita Bisht,-,Roorkee,Clawback,Clawback 2
+RDP,RDP,ML-DC,North,North,-,-,Loveleen Singh,-,Anil Sharma,Mohit Yadav,Anita Bisht,-,Rudrapur,Clawback,Clawback 2
+RUP,RUP,ML-DC,North,North,-,-,Loveleen Singh,-,Surya Kant Shakya,Mohit Yadav,Anita Bisht,-,Rupnagar,Clawback,Clawback 2
+CTC,CTC,ML-DC,East,East,Ranjita Sahu,Sebasis Rayguru,Ashish Ranjan,Wamiq Wadood,Kahnu Charan Barik,Saket Kumar,Mousumi,Srimanta Kumar Sahu,Cuttack,Clawback,Clawback 2
+CAR-ARO,CAR,Dexter,North,North,Ravi Kumar,Somvir Dalal,Loveleen Singh,Jitender Mohanlal,Suryakant,Mohit Yadav,Anita Bisht,Manjeet,Chandigarh,-,-
+HEB-DBP,HEB,Dexter,South,South,Palaniappan V,K K Vishal,Martin A,Shirish Ramesh Janai,Vinay K,Vishista MV,Vijay,Shivaraj K,Bangalore,-,-
+CAR-HRN,CAR,Dexter,North,North,Rohit Kumar,Shalini Singh,Loveleen Singh,Jitender Mohanlal,Suryakant,Mohit Yadav,Anita Bisht,Mohit Sharma,Panchkula,-,-
+JMU-JNI,JMU,Dexter,North,North,Amandeep Singh,Amit Naithani (J&K),Loveleen Singh,Jitender Mohanlal,Suryakant,Mohit Yadav,Anita Bisht,Deepak saxsena,Jammu,-,-
+WRJ-KTR,WRJ,Dexter,West,Central,Mayur Joshi,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Shraddha Dhatrak,Pune,-,-
+PCM-DEH,PCM,Dexter,West,West,Mayur Joshi,Krishna Rajbongshi,Ashish Jakar,Sachin Pawar,Praveen Tak,Pranay Rajas,Mayur Joshi,Akash Komatwar,Pune,-,-
+VZG-KOM,VZG,Dexter,South,South,Vibhor Karnwal,Banagani Sai Charan Tejesh,Sampath Kandula,Shirish Ramesh Janai,Sadu Sai Aneesh Babu,Abdul Lathif,Vijay,Safiya,Vizag,-,-
+LKO-INU,LKO,Dexter,North,North,Prasoon Yadav,G Sarvani,Manoj Harsh,Jitender Mohanlal,Anil Sharma,Mohit Yadav,Anita Bisht,Anjana Gupta,Lucknow,-,-
+CAR-PAN,CAR,Dexter,North,North,Rohit Kumar,Shalini Singh,Loveleen Singh,Jitender Mohanlal,Suryakant,Mohit Yadav,Anita Bisht,Ravi,Panchkula,-,-
